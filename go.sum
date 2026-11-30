@@ -1042,8 +1042,8 @@ github.com/a2aproject/a2a-go v0.3.15 h1:h5YpCiPq3jxQ5rIns7oDjPag3ivP8u817AzdA4F+
 github.com/a2aproject/a2a-go v0.3.15/go.mod h1:I7Cm+a1oL+UT6zMoP+roaRE5vdfUa1iQGVN8aSOuZ0I=
 github.com/a2aproject/a2a-go/v2 v2.3.1 h1:QWMdOX2UsJ8BJmjs952eo1FRyGsOVl0gFCKeM76AgGE=
 github.com/a2aproject/a2a-go/v2 v2.3.1/go.mod h1:mkZr8y2bUgAVQsjs/5fHK7xrRlAHDybMEyxWh2tKRC8=
-github.com/aalpar/deheap v1.1.2 h1:MABHLcnjqsffb8GLkUFDigqpBBxOMz0DoKM9QfELeTw=
-github.com/aalpar/deheap v1.1.2/go.mod h1:A+nfkD4JbS05sewV0he/MYgR/90vfqyMoNNROgs+rmA=
+github.com/aalpar/deheap v1.2.0 h1:6JGzNpfS7BWPD6DTUYRalbJFIyhUl0LK7FEij6Nv9vs=
+github.com/aalpar/deheap v1.2.0/go.mod h1:BlbfmM62FxhPW+VSArfoYI/K7sHHRWh32QkvBVU0P5c=
 github.com/abice/go-enum v0.9.5 h1:blgB3RRSKF3FZsvy4hgZLad+skWE/pg2+Fxp1tUBFtA=
 github.com/abice/go-enum v0.9.5/go.mod h1:+zAdZ2860f17QFEpw4aJlmGiF101E5HXaTzCkPpsC/Y=
 github.com/acomagu/bufpipe v1.0.4 h1:e3H4WUzM3npvo5uv95QuJM3cQspFNtFBzvJ2oNjKIDQ=
