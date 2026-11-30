@@ -1752,7 +1752,7 @@ require (
 	storj.io/common v0.0.0-20260818140313-d38275a3768b
 	storj.io/drpc v1.1.0
 	storj.io/eventkit v0.0.0-20260716074419-6861a92e2aa5
-	storj.io/infectious v1.0.1
+	storj.io/infectious v1.0.2
 	storj.io/picobuf v0.9.6
 	storj.io/uplink v1.14.5
 	v2ray.com/core v4.19.1+incompatible
