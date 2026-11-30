@@ -1953,8 +1953,8 @@ github.com/cockroachdb/datadriven v1.0.3 h1:7oz4YTJ5V9S6XKulyVG0cn+JIhDG+RoUcKsf
 github.com/cockroachdb/datadriven v1.0.3/go.mod h1:jsaKMvD3RBCATk1/jbUZM8C9idWBJME9+VRZ5+Liq1g=
 github.com/coder/websocket v1.8.15 h1:6B2JPeOGlpff2Uz6vOEH1Vzpi0iUz20A+lPVhPHtNUA=
 github.com/coder/websocket v1.8.15/go.mod h1:NX3SzP+inril6yawo5CQXx8+fk145lPDC6pumgx0mVg=
-github.com/colinmarc/hdfs/v2 v2.4.0 h1:v6R8oBx/Wu9fHpdPoJJjpGSUxo8NhHIwrwsfhFvU9W0=
-github.com/colinmarc/hdfs/v2 v2.4.0/go.mod h1:0NAO+/3knbMx6+5pCv+Hcbaz4xn/Zzbn9+WIib2rKVI=
+github.com/colinmarc/hdfs/v2 v2.6.0 h1:7/EEK1zPk55AZkCuprPiSzhDT0RQfYfCbXguDC7tyUI=
+github.com/colinmarc/hdfs/v2 v2.6.0/go.mod h1:qYO2NykkidctttR3Cw2PEhSRfnFqjKfRAGUwKdTeD4w=
 github.com/compose-spec/compose-go v1.20.2 h1:u/yfZHn4EaHGdidrZycWpxXgFffjYULlTbRfJ51ykjQ=
 github.com/compose-spec/compose-go v1.20.2/go.mod h1:+MdqXV4RA7wdFsahh/Kb8U0pAJqkg7mr4PM9tFKU8RM=
 github.com/containerd/cgroups/v3 v3.1.3 h1:eUNflyMddm18+yrDmZPn3jI7C5hJ9ahABE5q6dyLYXQ=
