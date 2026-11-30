@@ -1111,7 +1111,7 @@ require (
 	github.com/moby/sys/user v0.5.1
 	github.com/moby/sys/userns v0.2.1
 	github.com/moby/term v0.5.2
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee
 	github.com/montanaflynn/stats v0.14.0
 	github.com/moricho/tparallel v0.3.2
