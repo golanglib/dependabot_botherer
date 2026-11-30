@@ -144,7 +144,7 @@ require (
 	github.com/Shopify/go-lua v0.0.0-20261007132305-3f823f845ff9
 	github.com/Shopify/goreferrer v0.0.0-20250617153402-88c1d9a79b05
 	github.com/a2aproject/a2a-go v0.3.15
-	github.com/aalpar/deheap v1.1.2
+	github.com/aalpar/deheap v1.2.0
 	github.com/abice/go-enum v0.9.5
 	github.com/acomagu/bufpipe v1.0.4
 	github.com/adrg/xdg v0.5.3
