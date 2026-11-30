@@ -108,7 +108,7 @@ require (
 	github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp v1.39.0
 	github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric v0.62.0
 	github.com/HdrHistogram/hdrhistogram-go v1.4.0
-	github.com/IBM/nzgo/v12 v12.0.13
+	github.com/IBM/nzgo/v12 v12.0.14
 	github.com/IBM/sarama v1.62.0
 	github.com/JohannesKaufmann/dom v0.3.1
 	github.com/JohannesKaufmann/html-to-markdown v1.6.0
