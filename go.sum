@@ -1400,8 +1400,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.27 h1:2jIfOe
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.27/go.mod h1:LpMjYa8iT3kMkAxsVCGfyXkBDOOKsziY6S2wSpEvY70=
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.15 h1:jRCwllodRzOfdUZnty07OPuAl/Z3VFg+G/0KnAAZgqE=
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.15/go.mod h1:SfcL32Le6U1WSuswx/ZdGWwYwgP8F5CSV0H9VOlnyiU=
-github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.13 h1:cnAQqgDqIA6uBHQcmtnbSRn2Xj7JP3H4okMhP+R2t4g=
-github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.13/go.mod h1:66LeC0vh8/dktxGf6a6YzZo/Mz1FB1wmdfPbqNIAGsM=
+github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.14 h1:aoy9DYOCjj+aHsAkLmno7n2MFwr/o8gooqdEtBb6X44=
+github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.14/go.mod h1:KwAQGX9OmnzNRZM3Kyl5TmKvAcRGrfdZGKl1YESa06k=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.9.27/go.mod h1:EOwBD4J4S5qYszS5/3DpkejfuK+Z5/1uzICfPaZLtqw=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.14 h1:+uYcwTJB+5UhLrhxkOKUpR6+ls5ckbHqHC49M7crIOg=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.14/go.mod h1:POa4UPRV0vUNxPl2brT7/TmPHsFZvKP86DT0eTxV9C4=
@@ -1433,8 +1433,8 @@ github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.6/go.mod h1:9IiNXZPnSBSF0bKM9
 github.com/aws/aws-sdk-go-v2/service/sts v1.19.0/go.mod h1:BgQOMsg8av8jset59jelyPW7NoZcZXLVpDsXunGDrk8=
 github.com/aws/aws-sdk-go-v2/service/sts v1.53.2 h1:nLsYkVhvseSf0aBwvXwEjoYn9vN3GWGqlJYqH1zShmA=
 github.com/aws/aws-sdk-go-v2/service/sts v1.53.2/go.mod h1:7f/XsI45+GK2yL0Gg0gojsNXVlXx9+qtCSYk2HdE308=
-github.com/aws/aws-sdk-go-v2/service/timestreamwrite v1.45.7 h1:KLCsHKeJvv6Dzw9aXIJUZvZ4/hStagmpqzysODrgyGc=
-github.com/aws/aws-sdk-go-v2/service/timestreamwrite v1.45.7/go.mod h1:iK1RdYVyLX9rIx1pvlr6Gw4bliaKWT4qp/EqkryJML4=
+github.com/aws/aws-sdk-go-v2/service/timestreamwrite v1.45.8 h1:tNEewxwpp9ffHrk0fQ1vK6MtQ1WiTHKLjaW3W/TSPWE=
+github.com/aws/aws-sdk-go-v2/service/timestreamwrite v1.45.8/go.mod h1:qYiOx1Lg1IXRd1lC3DSQOZck7E5wVDsGvtU2lLZopOs=
 github.com/aws/smithy-go v1.8.0/go.mod h1:SObp3lf9smib00L/v3U2eAKG8FyQ7iLrJnQiAmR5n+E=
 github.com/aws/smithy-go v1.13.5/go.mod h1:Tg+OJXh4MB2R/uN61Ko2f6hTZwB/ZYGOtib8J3gBHzA=
 github.com/aws/smithy-go v1.28.11 h1:2aArhkXe0dFld6IFMlaVy47SbSdU/ZGbDaE7X2DjZkI=
