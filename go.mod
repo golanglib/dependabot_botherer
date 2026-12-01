@@ -241,7 +241,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.77.0
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.3
 	github.com/aws/aws-sdk-go-v2/service/codecommit v1.44.9
-	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.74.2
+	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.74.3
 	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.48.2
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.350.1
 	github.com/aws/aws-sdk-go-v2/service/kinesis v1.58.2
