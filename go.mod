@@ -1199,7 +1199,7 @@ require (
 	github.com/p4lang/p4runtime v1.5.0
 	github.com/package-url/packageurl-go v0.1.7
 	github.com/pandatix/go-cvss v0.6.4
-	github.com/pascaldekloe/goe v0.1.1
+	github.com/pascaldekloe/goe v0.2.0
 	github.com/pascaldekloe/name v1.0.1
 	github.com/paulmach/orb v0.14.0
 	github.com/pb33f/libopenapi v0.44.0
