@@ -246,7 +246,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.350.2
 	github.com/aws/aws-sdk-go-v2/service/kinesis v1.58.2
 	github.com/aws/aws-sdk-go-v2/service/kms v1.63.2
-	github.com/aws/aws-sdk-go-v2/service/s3 v1.116.2
+	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.0
 	github.com/aws/aws-sdk-go-v2/service/sso v1.39.7
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.7
 	github.com/aws/aws-sdk-go-v2/service/sts v1.53.2
