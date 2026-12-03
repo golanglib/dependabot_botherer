@@ -706,7 +706,7 @@ require (
 	github.com/gohugoio/locales v0.15.5
 	github.com/gohugoio/localescompressed v1.0.1
 	github.com/golang-jwt/jwt/v4 v4.5.2
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/golang-sql/sqlexp v0.1.0
 	github.com/golang/geo v0.0.0-20261106073233-5e8d6967632a
 	github.com/golang/glog v1.2.5
