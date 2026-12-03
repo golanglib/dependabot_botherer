@@ -2590,8 +2590,8 @@ github.com/go-ldap/ldap/v3 v3.4.15 h1:eRB4f4Ecn1POL1mO86+uUDlecmyWsdiJwh60bAUS4U
 github.com/go-ldap/ldap/v3 v3.4.15/go.mod h1:jeD0c98EdZQCKKKKe4kTWs5aCf6y+j8KuYsYLznZSQk=
 github.com/go-llsqlite/adapter v0.2.0 h1:6k4dmTSTg1eKIeH+2kBWaoohn9SFNZeg4LWayZweevI=
 github.com/go-llsqlite/adapter v0.2.0/go.mod h1:tcIEbwjdknnizwMsq9ogjMW6246aIjk97cRywjkbqZ0=
-github.com/go-llsqlite/crawshaw v0.7.0 h1:QOqbuwSWX5mhewW/ViGXp9oagBXNQHUFgucERbfn8/U=
-github.com/go-llsqlite/crawshaw v0.7.0/go.mod h1:WBslRHW04ExzYQ537vaYhCugB35IQIIaE6SMdDvkCOQ=
+github.com/go-llsqlite/crawshaw v0.7.1 h1:LXlwFhiYCMQNYNfvmMwkUj8QYgytKKKhY8avEA/guyY=
+github.com/go-llsqlite/crawshaw v0.7.1/go.mod h1:OUKLydiFeCme5Gq5/CoNB/V2cBCUdWLypcGM6MTm7+s=
 github.com/go-logfmt/logfmt v0.3.0/go.mod h1:Qt1PoO58o5twSAckw1HlFXLmHsOX5/0LbT9GBnD5lWE=
 github.com/go-logfmt/logfmt v0.4.0/go.mod h1:3RMwSq7FuexP4Kalkev3ejPJsZTpXXBr9+V4qmtdjCk=
 github.com/go-logfmt/logfmt v0.5.0/go.mod h1:wCYkCAKZfumFQihp8CzCvQ3paCTfi41vtzG1KdI/P7A=
