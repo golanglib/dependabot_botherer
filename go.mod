@@ -237,7 +237,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.5
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.25
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.11
-	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.30
+	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.31
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.77.0
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.4
 	github.com/aws/aws-sdk-go-v2/service/codecommit v1.44.9
@@ -246,7 +246,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.350.2
 	github.com/aws/aws-sdk-go-v2/service/kinesis v1.58.2
 	github.com/aws/aws-sdk-go-v2/service/kms v1.63.2
-	github.com/aws/aws-sdk-go-v2/service/s3 v1.116.2
+	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.0
 	github.com/aws/aws-sdk-go-v2/service/sso v1.39.7
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.7
 	github.com/aws/aws-sdk-go-v2/service/sts v1.53.2
