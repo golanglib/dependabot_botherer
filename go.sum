@@ -1410,8 +1410,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.20.15/go.mod h1:1WgfBC
 github.com/aws/aws-sdk-go-v2/service/kafka v1.65.5 h1:eJnPKWmq8VStrbchzvw2C9O71LX1OYVHrlDbjfBFLzM=
 github.com/aws/aws-sdk-go-v2/service/kafka v1.65.5/go.mod h1:paE27tdB2PUHS55VG9+7Arjcg2FwGp5WuHjyWiiTJ/A=
 github.com/aws/aws-sdk-go-v2/service/kinesis v1.6.0/go.mod h1:9O7UG2pELnP0hq35+Gd7XDjOLBkg7tmgRQ0y14ZjoJI=
-github.com/aws/aws-sdk-go-v2/service/kinesis v1.58.2 h1:gHpHn8/sd+UKkeTLJPKOog+gNWbuyYVmU+5O4+Ce320=
-github.com/aws/aws-sdk-go-v2/service/kinesis v1.58.2/go.mod h1:vnbj+8BXzqa/KcwJ5y7aUsxr22JEbv+xv+Aw1z0n0wo=
+github.com/aws/aws-sdk-go-v2/service/kinesis v1.58.3 h1:FdyqFWq7YtPpZw1FBe/tZQ6EVzcxfxPgUd62aINd55Y=
+github.com/aws/aws-sdk-go-v2/service/kinesis v1.58.3/go.mod h1:Fwq+mAOuVt/2uUsgVYMyJChUCAtVgi2i+BuYmGwrJrg=
 github.com/aws/aws-sdk-go-v2/service/kms v1.63.3 h1:EL6cpMMmVNby+mYsyvYAbChswz06QvVRmvtoC2mL8Kk=
 github.com/aws/aws-sdk-go-v2/service/kms v1.63.3/go.mod h1:IWeFVTsO+ZHoypc9Kzmh2wvGWtixbWSgWhdRzmlyGzs=
 github.com/aws/aws-sdk-go-v2/service/lightsail v1.66.5 h1:bqvyLWS2elUa8v7BPqKI9kqsJD2FJFIvOc4PGC88t3s=
