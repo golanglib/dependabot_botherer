@@ -1714,8 +1714,8 @@ github.com/bytedance/sonic/loader v0.5.3/go.mod h1:AR4NYCk5DdzZizZ5djGqQ92eEhCCc
 github.com/byteplus-sdk/byteplus-go-sdk-v2 v1.0.88 h1:Yz1NrKYZWXgL8/O/X50LgnCIpdRaNZIN9rchEG7oRLk=
 github.com/byteplus-sdk/byteplus-go-sdk-v2 v1.0.88/go.mod h1:eqR3bDX3XtdPBcB9vERznOyi0MAcAI1GFAdcRspNMBU=
 github.com/byteplus-sdk/byteplus-sdk-golang v1.0.16/go.mod h1:7iCaE+dR9EycrJU0GQyMhptbInLbQhsKXiDKDjNi8Vs=
-github.com/byteplus-sdk/byteplus-sdk-golang v1.0.77 h1:JVBNjpNRfCpyPp58h4XDuh+KqOM9Q0XFUw8m1hEWEaM=
-github.com/byteplus-sdk/byteplus-sdk-golang v1.0.77/go.mod h1:h9e7kokYFbwcaGai0ZVuhUczEAwDteRv6tOqNvuyoxE=
+github.com/byteplus-sdk/byteplus-sdk-golang v1.0.78 h1:AnwFYGGK3yF/fberfNA1pynglKkITEyBkJWbiU2quOY=
+github.com/byteplus-sdk/byteplus-sdk-golang v1.0.78/go.mod h1:h9e7kokYFbwcaGai0ZVuhUczEAwDteRv6tOqNvuyoxE=
 github.com/caarlos0/env/v6 v6.10.1 h1:t1mPSxNpei6M5yAeu1qtRdPAK29Nbcf/n3G7x+b3/II=
 github.com/caarlos0/env/v6 v6.10.1/go.mod h1:hvp/ryKXKipEkcuYjs9mI4bBCg+UI0Yhgm5Zu0ddvwc=
 github.com/caddyserver/caddy v1.0.5 h1:5B1Hs0UF2x2tggr2X9jL2qOZtDXbIWQb9YLbmlxHSuM=
