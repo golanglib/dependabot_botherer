@@ -341,7 +341,7 @@ require (
 	github.com/bufbuild/connect-go v1.10.0
 	github.com/bufbuild/protocompile v0.14.1
 	github.com/buger/jsonparser v1.6.1
-	github.com/buildkite/terminal-to-html/v3 v3.17.3
+	github.com/buildkite/terminal-to-html/v3 v3.18.0
 	github.com/butuzov/ireturn v0.4.1
 	github.com/butuzov/mirror v1.3.3
 	github.com/bytedance/gg v1.1.0
@@ -1819,6 +1819,7 @@ require (
 	github.com/bgentry/speakeasy v0.2.0 // indirect
 	github.com/blevesearch/zapx/v17 v17.2.5 // indirect
 	github.com/bodgit/ntlmssp v0.0.0-20240506230425-31973bb52d9b // indirect
+	github.com/buildkite/osc7501 v0.4.0 // indirect
 	github.com/casbin/casbin/v3 v3.8.1 // indirect
 	github.com/ccoveille/go-safecast/v2 v2.0.1 // indirect
 	github.com/cention-sany/utf7 v0.0.0-20170124080048-26cad61bd60a // indirect
