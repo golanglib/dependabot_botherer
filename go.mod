@@ -362,7 +362,7 @@ require (
 	github.com/calebcase/tmpfile v1.0.3
 	github.com/casbin/casbin/v2 v2.135.0
 	github.com/casbin/gorm-adapter/v3 v3.41.0
-	github.com/casbin/govaluate v1.10.0
+	github.com/casbin/govaluate v1.11.0
 	github.com/catenacyber/perfsprint v0.10.1
 	github.com/cch123/supermonkey v1.0.1
 	github.com/ccojocar/zxcvbn-go v1.0.4
