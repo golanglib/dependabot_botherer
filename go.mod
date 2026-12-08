@@ -1733,7 +1733,7 @@ require (
 	moul.io/http2curl/v2 v2.3.0
 	mvdan.cc/gofumpt v0.12.0
 	mvdan.cc/unparam v0.0.0-20260823230713-2fa3d841b0c8
-	mvdan.cc/xurls/v2 v2.6.0
+	mvdan.cc/xurls/v2 v2.7.0
 	pgregory.net/rapid v1.3.0
 	rsc.io/omap v1.2.0
 	rsc.io/ordered v1.1.1
