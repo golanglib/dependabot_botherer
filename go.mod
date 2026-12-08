@@ -1332,7 +1332,7 @@ require (
 	github.com/sashabaranov/go-openai v1.44.0
 	github.com/sashamelentyev/interfacebloat v1.1.0
 	github.com/sashamelentyev/usestdlibvars v1.29.0
-	github.com/sassoftware/go-rpmutils v0.4.0
+	github.com/sassoftware/go-rpmutils v0.5.0
 	github.com/scaleway/scaleway-sdk-go v1.41.0
 	github.com/seancfoley/bintree v1.4.0
 	github.com/seancfoley/ipaddress-go v1.8.5
@@ -1482,7 +1482,7 @@ require (
 	github.com/u-root/uio v0.0.0-20240224005618-d2acac8f3701
 	github.com/ugorji/go v1.2.14
 	github.com/ugorji/go/codec v1.3.2
-	github.com/ulikunitz/xz v0.5.16
+	github.com/ulikunitz/xz v0.5.18
 	github.com/ultraware/funlen v0.2.0
 	github.com/ultraware/whitespace v0.2.0
 	github.com/unidoc/freetype v0.2.5
