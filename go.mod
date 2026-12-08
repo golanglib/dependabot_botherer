@@ -1568,7 +1568,7 @@ require (
 	github.com/zeebo/blake3 v0.3.0
 	github.com/zeebo/errs v1.4.0
 	github.com/zeebo/pcg v1.0.1
-	github.com/zeebo/xxh3 v1.1.0
+	github.com/zeebo/xxh3 v1.2.0
 	github.com/zerobounce/zerobouncego v1.3.0
 	github.com/zitadel/logging v0.7.0
 	github.com/zitadel/oidc/v2 v2.12.2
