@@ -1703,7 +1703,7 @@ require (
 	k8s.io/kube-openapi v0.0.0-20261001230523-97fa35140926
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	layeh.com/radius v0.0.0-20231213012653-1006025d24f8
-	libvirt.org/go/libvirtxml v1.12008.0
+	libvirt.org/go/libvirtxml v1.12010.0
 	lukechampine.com/blake3 v1.5.3
 	lukechampine.com/uint128 v1.3.0
 	modernc.org/cc/v3 v3.41.0
