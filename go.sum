@@ -3243,8 +3243,8 @@ github.com/hanwen/go-fuse/v2 v2.12.1 h1:b6NXOPCraS9NvN4vtHZXDN1nsNKdoDlyafWxWnuO
 github.com/hanwen/go-fuse/v2 v2.12.1/go.mod h1:Jhm1VRAQoI4MYiawzVhc0K3StCLBob07TTT37CwmNpM=
 github.com/hanzoai/gochimp3 v1.0.0 h1:P+ApPXmJHyigXsOBk+OUb1MgVMR6H8u53JMF08xvlHk=
 github.com/hanzoai/gochimp3 v1.0.0/go.mod h1:zJr4NZygb2gyqkQpZ2Yf/UzbOhIhVfLCj8ST925KPrI=
-github.com/harlow/kinesis-consumer v0.5.1 h1:ttf4iOHU4Zm1rErlbMhI3mjlVmxJNymJXoB9LtS4guk=
-github.com/harlow/kinesis-consumer v0.5.1/go.mod h1:nwyVHWXx0sZm2GVGTZlmaElP1c2ScCbRJN3i/9gaznQ=
+github.com/harlow/kinesis-consumer v0.5.2 h1:clAgeEgJ0jelBb44Dso9ZGDMfIOxs3tVGEpgjMRGKiA=
+github.com/harlow/kinesis-consumer v0.5.2/go.mod h1:lAhp5e4G2n1iiE28b5SbxmbOUONmDKgakywjjp87mls=
 github.com/hashicorp/consul/api v1.1.0/go.mod h1:VmuI/Lkw1nC05EYQWNKwWGbkg+FbDBtguAZLlVdkD9Q=
 github.com/hashicorp/consul/api v1.9.1/go.mod h1:XjsvQN+RJGWI2TWy1/kqaE16HrR2J/FWgkYjdZQsX9M=
 github.com/hashicorp/consul/api v1.10.1/go.mod h1:XjsvQN+RJGWI2TWy1/kqaE16HrR2J/FWgkYjdZQsX9M=
