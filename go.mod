@@ -1643,7 +1643,7 @@ require (
 	golang.org/x/net v0.63.0
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sync v0.25.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	golang.org/x/telemetry v0.0.0-20261116191925-e77a43154acb
 	golang.org/x/telemetry/config v0.133.0
 	golang.org/x/term v0.48.0
