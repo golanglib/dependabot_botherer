@@ -1547,7 +1547,7 @@ require (
 	github.com/xuri/efp v0.0.3-0.20260924042702-217b81952dec
 	github.com/xuri/excelize/v2 v2.11.1
 	github.com/xuri/nfp v0.0.2-0.20250530014748-2ddeb826f9a9
-	github.com/xyproto/randomstring v1.2.0
+	github.com/xyproto/randomstring v1.2.1
 	github.com/yagipy/maintidx v1.0.0
 	github.com/yargevad/filepathx v1.0.0
 	github.com/yeya24/promlinter v0.3.0
