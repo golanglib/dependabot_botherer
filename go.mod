@@ -1,6 +1,6 @@
 module dependabot_botherer
 
-go 1.27.3
+go 1.27.4
 
 require (
 	4d63.com/gocheckcompilerdirectives v1.4.0
@@ -952,7 +952,7 @@ require (
 	github.com/julz/importas v0.2.0
 	github.com/jxskiss/base62 v1.1.0
 	github.com/kaptinlin/go-i18n v0.6.3
-	github.com/kaptinlin/jsonschema v0.9.11
+	github.com/kaptinlin/jsonschema v0.9.12
 	github.com/karamaru-alpha/copyloopvar v1.2.2
 	github.com/karrick/godirwalk v1.17.0
 	github.com/kataras/blocks v0.1.0
