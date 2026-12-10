@@ -1506,7 +1506,7 @@ require (
 	github.com/valyala/fasttemplate v1.2.2
 	github.com/valyala/gozstd v1.27.0
 	github.com/vapourismo/knx-go v0.0.0-20260813172143-02e535310602
-	github.com/vbatts/tar-split v0.12.3
+	github.com/vbatts/tar-split v0.12.5
 	github.com/vcaesar/cedar v0.50.1
 	github.com/vcaesar/tt v0.40.0
 	github.com/vektah/gqlparser/v2 v2.5.64
