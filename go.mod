@@ -152,7 +152,7 @@ require (
 	github.com/agext/levenshtein v1.2.3
 	github.com/agiledragon/gomonkey/v2 v2.14.5
 	github.com/agnivade/levenshtein v1.2.2
-	github.com/air-verse/air v1.67.4
+	github.com/air-verse/air v1.67.5
 	github.com/ajwerner/btree v0.3.0
 	github.com/akavel/rsrc v0.10.2
 	github.com/alecthomas/assert v1.0.0
@@ -1814,7 +1814,6 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/signin v1.14.3 // indirect
 	github.com/awslabs/kinesis-aggregation/go/v2 v2.0.0-20241004223953-c2774b1ab29b // indirect
 	github.com/aymerick/douceur v0.2.0 // indirect
-	github.com/bep/helpers v0.12.0 // indirect
 	github.com/bgentry/go-netrc v0.0.0-20140422174119-9fd32a8b3d3d // indirect
 	github.com/bgentry/speakeasy v0.2.0 // indirect
 	github.com/blevesearch/zapx/v17 v17.2.5 // indirect
