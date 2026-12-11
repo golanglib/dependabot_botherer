@@ -5018,8 +5018,8 @@ github.com/sashamelentyev/usestdlibvars v1.29.0/go.mod h1:8PpnjHMk5VdeWlVb4wCdrB
 github.com/sassoftware/go-rpmutils v0.5.0 h1:VI3Zf5SuAggm7bfJukCFdtYiiv9ZEsHu0o1tl15T5VQ=
 github.com/sassoftware/go-rpmutils v0.5.0/go.mod h1:78vpnrzg5UMXXW8z4vzxiSNGCpmBPK+3np2ZTX+tBj8=
 github.com/satori/go.uuid v1.2.0/go.mod h1:dA0hQrYB0VpLJoorglMZABFdXlWrHn1NEOzdhQKdks0=
-github.com/scaleway/scaleway-sdk-go v1.41.0 h1:WFJ6lwJCjx8ZAzlrsRPq4k60NnnNK2Y5fRCd5heOczw=
-github.com/scaleway/scaleway-sdk-go v1.41.0/go.mod h1:V7TfEMm3mctsBWYkWVNAW8R6f1KjFUtNgXdoD05onRg=
+github.com/scaleway/scaleway-sdk-go v1.42.0 h1:WkneqjqaHuXB4Pq94zDIKsxtVvivRdm2WZ2JAJ6kTWs=
+github.com/scaleway/scaleway-sdk-go v1.42.0/go.mod h1:V7TfEMm3mctsBWYkWVNAW8R6f1KjFUtNgXdoD05onRg=
 github.com/schollz/closestmatch v2.1.0+incompatible h1:Uel2GXEpJqOWBrlyI+oY9LTiyyjYS17cCYRqP13/SHk=
 github.com/schollz/closestmatch v2.1.0+incompatible/go.mod h1:RtP1ddjLong6gTkbtmuhtR2uUrrJOpYzYRvbcPAid+g=
 github.com/schollz/jsonstore v1.1.0 h1:WZBDjgezFS34CHI+myb4s8GGpir3UMpy7vWoCeO0n6E=
