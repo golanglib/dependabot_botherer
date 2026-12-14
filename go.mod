@@ -1106,7 +1106,7 @@ require (
 	github.com/moby/patternmatcher v0.6.1
 	github.com/moby/sys/atomicwriter v0.1.0
 	github.com/moby/sys/mountinfo v0.7.4
-	github.com/moby/sys/sequential v0.7.0
+	github.com/moby/sys/sequential v0.8.0
 	github.com/moby/sys/signal v0.7.1
 	github.com/moby/sys/user v0.5.1
 	github.com/moby/sys/userns v0.2.1
