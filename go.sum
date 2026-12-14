@@ -1379,8 +1379,8 @@ github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.77.1 h1:NkCoy+12wgTA8g4y5WSkJ
 github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.77.1/go.mod h1:n38JhfJmYd2PsIT0kD2fa96ocWc3y7O908ad4nG1+Dw=
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.93.1 h1:AIE00g6ruv36x7DyqhRo519ZRTbflJ31NAue6Gb0Mlk=
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.93.1/go.mod h1:pkyB5CVVlsUQizrg4YNkjXObLvvFfesHGSBU8l30OYo=
-github.com/aws/aws-sdk-go-v2/service/codecommit v1.44.11 h1:1tOKXabE75tTl8ewYyHMOHsNX6N7vifmFNdHbO+7LnY=
-github.com/aws/aws-sdk-go-v2/service/codecommit v1.44.11/go.mod h1:CUdppUY07eP4cAFIcAXbRmcgepwUpRO4dV5/QVe7f0k=
+github.com/aws/aws-sdk-go-v2/service/codecommit v1.45.0 h1:kXBjVEkIxCGNuJemAu6CKUiRTRgYKgPKss/wsYYisow=
+github.com/aws/aws-sdk-go-v2/service/codecommit v1.45.0/go.mod h1:31E10xvb9zoVHr09Ta34iaxmSDlSOjK2cpkZqQCaLC8=
 github.com/aws/aws-sdk-go-v2/service/dynamodb v1.75.1 h1:Km3vqqLTPhWO51gExpGKvt+tYinmwliG3HcdzlYMgWw=
 github.com/aws/aws-sdk-go-v2/service/dynamodb v1.75.1/go.mod h1:/omLxzzkaD6Q7LnGe97ThS8uORN3A9xIt7KNMgxHiaQ=
 github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.49.1 h1:aOgmUiy8FwonC92q3bajYkZMAC79aIM1Mk9qdixCcjk=
