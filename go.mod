@@ -232,14 +232,14 @@ require (
 	github.com/aws/aws-lambda-go v1.55.1
 	github.com/aws/aws-sdk-go v1.55.8
 	github.com/aws/aws-sdk-go-v2 v1.49.1
-	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.29
+	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.30
 	github.com/aws/aws-sdk-go-v2/config v1.33.27
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.8
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.26
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.13
 	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.35
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.77.1
-	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.5
+	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.93.1
 	github.com/aws/aws-sdk-go-v2/service/codecommit v1.44.11
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.75.1
 	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.48.3
