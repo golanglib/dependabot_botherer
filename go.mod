@@ -1650,7 +1650,7 @@ require (
 	golang.org/x/text v0.45.0
 	golang.org/x/time v0.16.0
 	golang.org/x/tools v0.54.0
-	golang.org/x/vuln v1.10.0
+	golang.org/x/vuln v1.11.0
 	golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da
 	golang.zx2c4.com/wireguard v0.0.0-20261024220952-b3bc704ef0ee
 	golang.zx2c4.com/wireguard/wgctrl v0.0.0-20241231184526-a9ab2273dd10
