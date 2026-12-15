@@ -1700,8 +1700,8 @@ github.com/bytedance/sonic v1.16.0 h1:puri8XAtl1iWvIEPbrzEn1lJ+wFF4ra1GN+lt1Y97g
 github.com/bytedance/sonic v1.16.0/go.mod h1:nn7CoK5W+LKbl22XGJrXg6SwzaFAcVs89miqzkqDwOU=
 github.com/bytedance/sonic/loader v0.5.3 h1:ziVGAbXQtLoaot/M6YQxntGkekxz6B/DyuJVwnTbMAA=
 github.com/bytedance/sonic/loader v0.5.3/go.mod h1:AR4NYCk5DdzZizZ5djGqQ92eEhCCcdf5x77udYiSJRo=
-github.com/byteplus-sdk/byteplus-go-sdk-v2 v1.0.89 h1:+463URKQAg+2Xswsf9fmP2nbq2dMicMCX1spE7eYYF0=
-github.com/byteplus-sdk/byteplus-go-sdk-v2 v1.0.89/go.mod h1:eqR3bDX3XtdPBcB9vERznOyi0MAcAI1GFAdcRspNMBU=
+github.com/byteplus-sdk/byteplus-go-sdk-v2 v1.0.90 h1:ws98QFAiPtw9X837iSRSxdQakMnBSRCL59xlhSk7irQ=
+github.com/byteplus-sdk/byteplus-go-sdk-v2 v1.0.90/go.mod h1:eqR3bDX3XtdPBcB9vERznOyi0MAcAI1GFAdcRspNMBU=
 github.com/byteplus-sdk/byteplus-sdk-golang v1.0.16/go.mod h1:7iCaE+dR9EycrJU0GQyMhptbInLbQhsKXiDKDjNi8Vs=
 github.com/byteplus-sdk/byteplus-sdk-golang v1.0.78 h1:AnwFYGGK3yF/fberfNA1pynglKkITEyBkJWbiU2quOY=
 github.com/byteplus-sdk/byteplus-sdk-golang v1.0.78/go.mod h1:h9e7kokYFbwcaGai0ZVuhUczEAwDteRv6tOqNvuyoxE=
