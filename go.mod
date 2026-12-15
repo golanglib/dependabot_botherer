@@ -196,7 +196,7 @@ require (
 	github.com/anacrolix/squirrel v0.6.4
 	github.com/anacrolix/stm v0.6.0
 	github.com/anacrolix/sync v0.6.0
-	github.com/anacrolix/tagflag v1.4.0
+	github.com/anacrolix/tagflag v1.4.1
 	github.com/anacrolix/torrent v1.58.1
 	github.com/anacrolix/upnp v0.1.4
 	github.com/anchore/go-struct-converter v0.2.1
