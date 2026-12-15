@@ -525,7 +525,7 @@ require (
 	github.com/elazarl/goproxy/ext v0.0.0-20261127191045-cdfff367fdcd
 	github.com/elliotchance/orderedmap v1.9.0
 	github.com/emersion/go-imap v1.2.1
-	github.com/emersion/go-imap/v2 v2.0.0-beta.9
+	github.com/emersion/go-imap/v2 v2.0.0-beta.10
 	github.com/emersion/go-message v0.18.2
 	github.com/emersion/go-sasl v0.0.0-20241020182733-b788ff22d5a6
 	github.com/emersion/go-smtp v0.26.0
