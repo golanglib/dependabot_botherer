@@ -934,7 +934,7 @@ require (
 	github.com/jinzhu/inflection v1.0.0
 	github.com/jinzhu/now v1.1.5
 	github.com/jjti/go-spancheck v0.6.5
-	github.com/jlaffaye/ftp v0.2.4
+	github.com/jlaffaye/ftp v0.2.5-0.20261123020948-2ec04ba41be0
 	github.com/jmespath/go-jmespath v0.4.1-0.20220621161143-b0104c826a24
 	github.com/jmhodges/clock v1.2.0
 	github.com/jmhodges/levigo v1.0.0
@@ -1278,7 +1278,7 @@ require (
 	github.com/r3labs/sse/v2 v2.10.0
 	github.com/rabbitmq/amqp091-go v1.17.0
 	github.com/raeperd/recvcheck v0.3.2
-	github.com/rclone/rclone v1.76.0
+	github.com/rclone/rclone v1.76.1
 	github.com/redis/go-redis/v9 v9.24.1
 	github.com/redis/rueidis v1.0.80
 	github.com/refraction-networking/utls v1.8.2
