@@ -640,7 +640,7 @@ require (
 	github.com/go-openapi/inflect v1.0.1
 	github.com/go-openapi/jsonpointer v1.0.4
 	github.com/go-openapi/jsonreference v1.0.4
-	github.com/go-openapi/loads v0.25.5
+	github.com/go-openapi/loads v0.26.0
 	github.com/go-openapi/runtime v0.33.6
 	github.com/go-openapi/spec v1.0.3
 	github.com/go-openapi/strfmt v0.28.0
