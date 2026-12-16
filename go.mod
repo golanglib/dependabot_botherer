@@ -1034,7 +1034,7 @@ require (
 	github.com/markbates/goth v1.82.0
 	github.com/marten-seemann/qtls v0.10.0
 	github.com/marten-seemann/qtls-go1-15 v0.1.5
-	github.com/maruel/natural v1.3.1
+	github.com/maruel/natural v1.3.2
 	github.com/mastercactapus/proxyprotocol v0.0.4
 	github.com/masterzen/winrm v0.0.0-20250927112105-5f8e6c707321
 	github.com/matoous/go-nanoid v1.5.1
@@ -1463,7 +1463,7 @@ require (
 	github.com/tidwall/tinylru v1.2.1
 	github.com/tidwall/wal v1.2.1
 	github.com/tiendc/go-deepcopy v1.7.2
-	github.com/timakin/bodyclose v0.0.0-20260723120731-857993a2939c
+	github.com/timakin/bodyclose v0.0.0-20261107224203-8bb60b19bea4
 	github.com/timonwong/loggercheck v0.13.1
 	github.com/timshannon/bolthold v0.0.0-20240314194003-30aac6950928
 	github.com/tinylib/msgp v1.6.5
@@ -1732,7 +1732,7 @@ require (
 	modernc.org/z v1.7.4
 	moul.io/http2curl/v2 v2.3.0
 	mvdan.cc/gofumpt v0.12.0
-	mvdan.cc/unparam v0.0.0-20260823230713-2fa3d841b0c8
+	mvdan.cc/unparam v0.0.0-20261102141913-394cd0a56cd5
 	mvdan.cc/xurls/v2 v2.7.0
 	pgregory.net/rapid v1.3.0
 	rsc.io/omap v1.2.0
