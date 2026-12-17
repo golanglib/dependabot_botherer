@@ -5479,8 +5479,8 @@ github.com/tklauser/numcpus v0.12.0/go.mod h1:ABHeXzJnr/qqwguhClkZKT1/8VABcYrsyU
 github.com/tmc/grpc-websocket-proxy v0.0.0-20190109142713-0ad062ec5ee5/go.mod h1:ncp9v5uamzpCO7NfCPTXjqaC+bZgJeR0sMTm6dMHP7U=
 github.com/tmc/grpc-websocket-proxy v0.0.0-20220101234140-673ab2c3ae75 h1:6fotK7otjonDflCTK0BCfls4SPy3NcCVb5dqqmbRknE=
 github.com/tmc/grpc-websocket-proxy v0.0.0-20220101234140-673ab2c3ae75/go.mod h1:KO6IkyS8Y3j8OdNO85qEYBsRPuteD+YciPomcXdrMnk=
-github.com/tmc/langchaingo v0.1.17 h1:/cX8VoqWcDnfIV4jqphHqX9tRT1RYvPEdspR3NhkVd8=
-github.com/tmc/langchaingo v0.1.17/go.mod h1:L76vco4Slaz/X9P3G2zNhaBOLiYjeB5YVteS9ZTqLhc=
+github.com/tmc/langchaingo v0.1.18 h1:TUXY5N32jNnQE/791dtTlXRpc3Y4X2yHwXQw3SgUF2Q=
+github.com/tmc/langchaingo v0.1.18/go.mod h1:Wbcc+M+W+VS27ZcfF1Pxvn4E1JBTBMIN4PQdUjR+fJs=
 github.com/tomarrell/wrapcheck/v2 v2.13.0 h1:jYbLNs8PDkzGCY6d5LUzJdY7Bq//CTlb2HxZGV5z0JY=
 github.com/tomarrell/wrapcheck/v2 v2.13.0/go.mod h1:AQhQuZd0p7b6rfW+vUwHm5OMCGgp63moQ9Qr/0BpIWo=
 github.com/tommy-muehle/go-mnd/v2 v2.5.1 h1:NowYhSdyE/1zwK9QCLeRb6USWdoif80Ie+v+yU8u1Zw=
