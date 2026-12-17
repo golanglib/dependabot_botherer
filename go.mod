@@ -523,7 +523,7 @@ require (
 	github.com/eino-contrib/jsonschema v1.0.3
 	github.com/elazarl/goproxy v1.9.5
 	github.com/elazarl/goproxy/ext v0.0.0-20261127191045-cdfff367fdcd
-	github.com/elliotchance/orderedmap v1.9.0
+	github.com/elliotchance/orderedmap v1.10.0
 	github.com/emersion/go-imap v1.2.1
 	github.com/emersion/go-imap/v2 v2.0.0-beta.10
 	github.com/emersion/go-message v0.18.2
