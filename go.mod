@@ -635,17 +635,17 @@ require (
 	github.com/go-logr/stdr v1.2.2
 	github.com/go-logr/zapr v1.3.0
 	github.com/go-ole/go-ole v1.3.0
-	github.com/go-openapi/analysis v1.0.3
+	github.com/go-openapi/analysis v1.0.4
 	github.com/go-openapi/errors v0.22.9
 	github.com/go-openapi/inflect v1.0.1
 	github.com/go-openapi/jsonpointer v1.0.4
 	github.com/go-openapi/jsonreference v1.0.4
-	github.com/go-openapi/loads v0.26.0
-	github.com/go-openapi/runtime v0.33.6
-	github.com/go-openapi/spec v1.0.3
+	github.com/go-openapi/loads v0.26.1
+	github.com/go-openapi/runtime v0.34.1
+	github.com/go-openapi/spec v1.0.4
 	github.com/go-openapi/strfmt v0.28.1
 	github.com/go-openapi/swag v0.30.0
-	github.com/go-openapi/validate v1.0.5
+	github.com/go-openapi/validate v1.0.6
 	github.com/go-playground/assert/v2 v2.2.0
 	github.com/go-playground/form/v4 v4.5.2
 	github.com/go-playground/locales v0.14.2
@@ -1860,18 +1860,18 @@ require (
 	github.com/git-lfs/go-netrc v0.0.0-20250218165306-ba0029b43d11 // indirect
 	github.com/go-json-experiment/json v1.27.2 // indirect
 	github.com/go-openapi/core/json v0.0.5 // indirect
-	github.com/go-openapi/go-yaml v0.0.5 // indirect
+	github.com/go-openapi/go-yaml v0.0.6 // indirect
 	github.com/go-openapi/swag/cmdutils v0.30.0 // indirect
-	github.com/go-openapi/swag/conv v0.30.0 // indirect
-	github.com/go-openapi/swag/fileutils v0.30.0 // indirect
-	github.com/go-openapi/swag/jsonutils v0.30.0 // indirect
-	github.com/go-openapi/swag/loading v0.30.0 // indirect
-	github.com/go-openapi/swag/mangling v0.30.0 // indirect
+	github.com/go-openapi/swag/conv v0.30.1 // indirect
+	github.com/go-openapi/swag/fileutils v0.30.1 // indirect
+	github.com/go-openapi/swag/jsonutils v0.30.1 // indirect
+	github.com/go-openapi/swag/loading v0.30.1 // indirect
+	github.com/go-openapi/swag/mangling v0.30.1 // indirect
 	github.com/go-openapi/swag/netutils v0.30.0 // indirect
-	github.com/go-openapi/swag/pools v0.30.0 // indirect
-	github.com/go-openapi/swag/stringutils v0.30.0 // indirect
-	github.com/go-openapi/swag/typeutils v0.30.0 // indirect
-	github.com/go-openapi/swag/yamlutils v0.30.0 // indirect
+	github.com/go-openapi/swag/pools v0.30.1 // indirect
+	github.com/go-openapi/swag/stringutils v0.30.1 // indirect
+	github.com/go-openapi/swag/typeutils v0.30.1 // indirect
+	github.com/go-openapi/swag/yamlutils v0.30.1 // indirect
 	github.com/gobwas/glob v1.1.0 // indirect
 	github.com/gofrs/uuid v4.4.0+incompatible // indirect
 	github.com/golang-jwt/jwt v3.2.2+incompatible // indirect
