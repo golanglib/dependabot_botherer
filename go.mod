@@ -239,7 +239,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.14
 	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.39
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.78.1
-	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.93.1
+	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.94.0
 	github.com/aws/aws-sdk-go-v2/service/codecommit v1.45.0
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.75.1
 	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.0
