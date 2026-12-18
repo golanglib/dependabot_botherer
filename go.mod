@@ -231,7 +231,7 @@ require (
 	github.com/awnumar/memguard v0.23.0
 	github.com/aws/aws-lambda-go v1.55.1
 	github.com/aws/aws-sdk-go v1.55.8
-	github.com/aws/aws-sdk-go-v2 v1.49.1
+	github.com/aws/aws-sdk-go-v2 v1.50.0
 	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.30
 	github.com/aws/aws-sdk-go-v2/config v1.33.30
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.11
@@ -247,7 +247,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/kinesis v1.59.1
 	github.com/aws/aws-sdk-go-v2/service/kms v1.64.1
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.118.1
-	github.com/aws/aws-sdk-go-v2/service/sso v1.40.0
+	github.com/aws/aws-sdk-go-v2/service/sso v1.41.0
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.45.0
 	github.com/aws/aws-sdk-go-v2/service/sts v1.56.1
 	github.com/aws/aws-sdk-go-v2/service/timestreamwrite v1.46.0
@@ -1802,8 +1802,8 @@ require (
 	github.com/apparentlymart/go-textseg/v17 v17.0.1 // indirect
 	github.com/aryann/difflib v0.0.0-20210328193216-ff5ff6dc229b // indirect
 	github.com/avast/retry-go v3.0.0+incompatible // indirect
-	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.16 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.16 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.17 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.17 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.16 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.28 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.17 // indirect
