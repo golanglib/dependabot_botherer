@@ -232,7 +232,7 @@ require (
 	github.com/aws/aws-lambda-go v1.55.1
 	github.com/aws/aws-sdk-go v1.55.8
 	github.com/aws/aws-sdk-go-v2 v1.50.0
-	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.30
+	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.7.31
 	github.com/aws/aws-sdk-go-v2/config v1.34.0
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.0
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.29
@@ -244,7 +244,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.75.1
 	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.49.1
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.354.0
-	github.com/aws/aws-sdk-go-v2/service/kinesis v1.59.1
+	github.com/aws/aws-sdk-go-v2/service/kinesis v1.60.0
 	github.com/aws/aws-sdk-go-v2/service/kms v1.64.1
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.118.1
 	github.com/aws/aws-sdk-go-v2/service/sso v1.41.0
