@@ -5833,8 +5833,8 @@ go.etcd.io/etcd/client/pkg/v3 v3.7.5 h1:7ic3cBY7yQyYoemmhXKx5IoDDCd0SvU9F3pFUrGZ
 go.etcd.io/etcd/client/pkg/v3 v3.7.5/go.mod h1:jVpHYdhSwRClLk5VhnBDRbIlA3k8Pwi0Pmm8gi3iSaU=
 go.etcd.io/etcd/client/v2 v2.305.0/go.mod h1:h9puh54ZTgAKtEbut2oe9P4L/oqKCVB6xsXlzd7alYQ=
 go.etcd.io/etcd/client/v2 v2.305.1/go.mod h1:pMEacxZW7o8pg4CrFE7pquyCJJzZvkvdD2RibOCCCGs=
-go.etcd.io/etcd/client/v2 v2.305.36 h1:TBLGB1EeonId6lFL4BgmSH/TJ5euSjuDhu+VQu759W0=
-go.etcd.io/etcd/client/v2 v2.305.36/go.mod h1:Ag6DZKlaO1RKSGFJZtGevrwUw0VIIrSOsICcGFZDNH8=
+go.etcd.io/etcd/client/v2 v2.305.37 h1:WJXkRcIIqVdUkCjPxl2iGsaGDGuXhiO9XRckB1ovO7U=
+go.etcd.io/etcd/client/v2 v2.305.37/go.mod h1:RocQk0Tc+havBYqi/7Rf208bwwWqs+iCG8AKdjGB6ik=
 go.etcd.io/etcd/client/v3 v3.5.0/go.mod h1:AIKXXVX/DQXtfTEqBryiLTUXwON+GuvO6Z7lLS/oTh0=
 go.etcd.io/etcd/client/v3 v3.7.5 h1:ihR+iurgyFfgkOTJmpPONl2eVB8k0O8DTkyyVZbYGbQ=
 go.etcd.io/etcd/client/v3 v3.7.5/go.mod h1:fc1CoF5c4xoah+92KjxzyQTA3ANaOz6uppPdTPu/nwY=
