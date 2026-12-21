@@ -1691,16 +1691,16 @@ require (
 	h12.io/socks v1.0.3
 	honnef.co/go/tools v0.8.2
 	howett.net/plist v1.0.1
-	k8s.io/api v0.37.4
+	k8s.io/api v0.38.0
 	k8s.io/apiextensions-apiserver v0.37.4
-	k8s.io/apimachinery v0.37.4
+	k8s.io/apimachinery v0.38.0
 	k8s.io/apiserver v0.37.4
 	k8s.io/client-go v0.37.4
 	k8s.io/code-generator v0.37.4
 	k8s.io/component-base v0.37.4
 	k8s.io/gengo/v2 v2.0.0-20260408192533-25e2208e0dc3
 	k8s.io/klog/v2 v2.140.0
-	k8s.io/kube-openapi v0.0.0-20261001230523-97fa35140926
+	k8s.io/kube-openapi v0.0.0-20261014044854-ca3452a79603
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd
 	layeh.com/radius v0.0.0-20231213012653-1006025d24f8
 	libvirt.org/go/libvirtxml v1.12010.0
@@ -2061,7 +2061,7 @@ require (
 	pack.ag/amqp v0.11.0 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect
 	sigs.k8s.io/structured-merge-diff/v6 v6.4.2 // indirect
-	sigs.k8s.io/structured-merge-diff/v7 v7.0.0 // indirect
+	sigs.k8s.io/structured-merge-diff/v7 v7.0.1 // indirect
 	software.sslmate.com/src/go-pkcs12 v0.7.3 // indirect
 	tags.cncf.io/container-device-interface v1.1.1 // indirect
 )
