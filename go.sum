@@ -1358,8 +1358,8 @@ github.com/aws/aws-sdk-go-v2/config v1.34.2/go.mod h1:1E/YmvWrK1iKwe3Yrdt7wp/Br3
 github.com/aws/aws-sdk-go-v2/credentials v1.13.24/go.mod h1:jYPYi99wUOPIFi0rhiOvXeSEReVOzBqFNOX5bXYoG2o=
 github.com/aws/aws-sdk-go-v2/credentials v1.22.2 h1:UlcYB+/AwazPm4zOwD2kedrXbQbDpo6CBhQuEEepfsM=
 github.com/aws/aws-sdk-go-v2/credentials v1.22.2/go.mod h1:89m7HVKwlEL1YhF3BYr+1bM13ebx/hCLJhD25U7gTGY=
-github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.30 h1:9sNyHB+E3vb/Acqxz2cG1hAy0RvwoJN4XmDXHOYiKI8=
-github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.30/go.mod h1:OPQqCnLefQnkGvjN1KVWtyT6snzT89zBBME8zdNB6F4=
+github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.32 h1:88imZIixz8S3X+FkpXvg6AKRwAnNaFQQzUOiE/hKr8c=
+github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.32/go.mod h1:8YglquiWkuT9mTmXlMhLuqk39lq2f24zN/ieGIRd2EI=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.13.3/go.mod h1:4Q0UFP0YJf0NrsEuEYHpM9fTSEVnD16Z3uyEF7J9JGM=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.16 h1:M1gO03xPm7Z4wgpFEO9gPcAuCLrCtWFQtJw+92y9AO4=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.16/go.mod h1:eNmWP5ICifC4D3pKjTETGuBLnC30+8dNbvGUvTDihus=
@@ -1381,8 +1381,8 @@ github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.96.0 h1:iokhbpq21Y649JDsd
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.96.0/go.mod h1:KEej8qaqY955UJBTsmLvl0f8O52HZ8MmzCHFP2Fd7eY=
 github.com/aws/aws-sdk-go-v2/service/codecommit v1.46.2 h1:29AIvPZS1Ki5oDRBISpPvXkiiAu3crLCBWF77FZSO/0=
 github.com/aws/aws-sdk-go-v2/service/codecommit v1.46.2/go.mod h1:R5uiEZlBLPGqAIX3h6/rnLzoOJUO8IdgHmV6zF/e5uc=
-github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.0 h1:xZZKX8zkdOhvUTJbJZygO+/HVIX8Wi2SwVvehTASPZo=
-github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.0/go.mod h1:4OrI1gWXkKW43iRHCK/iXIu4IppN9NqfWI4mCvUKGN8=
+github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.2 h1:PcFUteZWP/S+kJbtjvZJbO6JZRu55F4V8tXrK2o+HS0=
+github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.2/go.mod h1:gdoolcL5fMBI7Yoly6ccoT+KK27yc01rqyQj8JsXfEM=
 github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.2 h1:fY0+joP9sn44O1iaul15WGQKwz3Pv1Q1PyTYwbueKF4=
 github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.2/go.mod h1:hJ2HJN3SW5CXWlt5cbCCkY+rQwchGADw5/LlSiJ1ohs=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.355.0 h1:8nrubS/S9hWn4HIHVAWFNbnk1jabQ0rc/kaQ4MVbfD8=
@@ -1395,8 +1395,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.31 h1:N7DGOw
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.31/go.mod h1:2ZxgJ1HqSWB4X12KmW0aq7hySBYy6T6gJJD5FTBvTFI=
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.20 h1:1Fy5YXKIaQM3cuWcOWzgsjCEcj8LDaWZsmlJYdqJ16U=
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.20/go.mod h1:xEkKvBbTrO1dfS7/WPOrqADqHva2a5ff9Uue7XHG35s=
-github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.17 h1:uFeiVhLwBamXfz3tYYVC4of2TVARskJHNWe8vh90ugY=
-github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.17/go.mod h1:h7Izd0sV17zxfRSPcupEezbhb7aiOnN7iNOHep/Q4xs=
+github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.19 h1:y1OALBskw4qYr6/dLG/wf6ngslRs1InNtlxmqWd8mhE=
+github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.19/go.mod h1:gJPBQBUVpES5U+UBdCIYgnkTCrRn+jcbMWzLMY5C4L4=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.9.27/go.mod h1:EOwBD4J4S5qYszS5/3DpkejfuK+Z5/1uzICfPaZLtqw=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.19 h1:+pAMqlvn01vzCVdH7g9vDs25lDdyBGHMSOfXjyQ8LCE=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.19/go.mod h1:POkO2BzXkgOkN5PZpsxwx49C1ivEZIVZvbUvAIPXhGo=
