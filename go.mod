@@ -240,7 +240,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.39
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.79.0
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.94.0
-	github.com/aws/aws-sdk-go-v2/service/codecommit v1.46.0
+	github.com/aws/aws-sdk-go-v2/service/codecommit v1.46.2
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.0
 	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.0
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.355.0
