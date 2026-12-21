@@ -7,8 +7,8 @@ bitbucket.org/creachadair/stringset v0.0.14 h1:t1ejQyf8utS4GZV/4fM+1gvYucggZkfhb
 bitbucket.org/creachadair/stringset v0.0.14/go.mod h1:Ej8fsr6rQvmeMDf6CCWMWGb14H9mz8kmDgPPTdiVT0w=
 buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.12-20261204210525-474a40234d2e.2 h1:9T4vYNf3ELQigBJinwuONI93AksdDBEA2PxnsjbDCOU=
 buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.12-20261204210525-474a40234d2e.2/go.mod h1:TCt1lluMFnctISJXvkIQ4x3ABrPuUKCWKyjKdkJNBpw=
-cel.dev/cel-go v0.32.0 h1:irvpFKr5EuGPyxeME03ERh0rii1TX+BDAnB9eL3IvNk=
-cel.dev/cel-go v0.32.0/go.mod h1:DnVip7tpJSsgZymwfT+m1tnEVy3ivAjSMXPx12YrMkU=
+cel.dev/cel-go v0.33.4 h1:9hd5BRPQZwj81qOddEXh0WhE1N3shkG3ad89pSqk+iU=
+cel.dev/cel-go v0.33.4/go.mod h1:DnVip7tpJSsgZymwfT+m1tnEVy3ivAjSMXPx12YrMkU=
 cel.dev/expr v0.27.0 h1:wYJSFWPfKIyTPn3HWzUz6yxRH9TQpIQfUuC3SOYWuYM=
 cel.dev/expr v0.27.0/go.mod h1:hrXvqGP6G6gyx8UAHSHJ5RGk//1Oj5nXQ2NI02Nrsg4=
 cloud.google.com/go v0.26.0/go.mod h1:aQUYkXzVsufM+DwF1aE+0xfcU+56JwCaLick0ClmMTw=
@@ -7203,8 +7203,8 @@ k8s.io/apiextensions-apiserver v0.37.4 h1:hEf2Z3uoEycl6g+eSRmh9cx+z+S71HSVfzQRmg
 k8s.io/apiextensions-apiserver v0.37.4/go.mod h1:T/3jtmcTvJ+6GcWYaTteqrV52BxFQNtd9mvXAifOvXo=
 k8s.io/apimachinery v0.38.0 h1:X3Uwhd8mbdR71km4PoGATRMs++/DvLC/xtwaQnyiByM=
 k8s.io/apimachinery v0.38.0/go.mod h1:wPvcYl5O5p68xGrJyLLTUHXZR3030eSB1tvwwyeZujA=
-k8s.io/apiserver v0.37.4 h1:NLb5TsZCScPD542+7YQg0OFv/T2BAGUWQ3TcB8DHX5M=
-k8s.io/apiserver v0.37.4/go.mod h1:uGYUaYOn1l9rtsBQQndpo3JVsENNbSYQ0sR+6F9YtMo=
+k8s.io/apiserver v0.38.0 h1:yjTre4XWyYlAbnZMgCcsTe+AjMwZ+p4ZNEqMRZsNUJo=
+k8s.io/apiserver v0.38.0/go.mod h1:7dMzwejzkjLA3w948ZTGwFH9fkVunEovIwYWD6G5Hqs=
 k8s.io/client-go v0.38.0 h1:MFPoJDZdF6DOgK0HKIxxrerA0Tt1Of7xLo9Tnw02RmI=
 k8s.io/client-go v0.38.0/go.mod h1:5oslugmlsARJt+qVIT1rakNslk1m2P6jQqJt4Wat9+k=
 k8s.io/code-generator v0.38.0 h1:18yOf6/x4+YjFS7W3Uo8IJzSHD0plSg181oJIR51ndI=
