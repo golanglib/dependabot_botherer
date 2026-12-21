@@ -868,7 +868,7 @@ require (
 	github.com/hhrutter/tiff v1.0.8
 	github.com/hinshun/vt10x v0.0.0-20220119200601-820417d04eec
 	github.com/huandu/go-assert v1.1.6
-	github.com/huandu/skiplist v1.2.1
+	github.com/huandu/skiplist v1.2.3
 	github.com/huandu/xstrings v1.6.11
 	github.com/iancoleman/orderedmap v0.3.0
 	github.com/iancoleman/strcase v0.3.0
