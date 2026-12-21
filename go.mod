@@ -1694,7 +1694,7 @@ require (
 	k8s.io/api v0.38.0
 	k8s.io/apiextensions-apiserver v0.37.4
 	k8s.io/apimachinery v0.38.0
-	k8s.io/apiserver v0.37.4
+	k8s.io/apiserver v0.38.0
 	k8s.io/client-go v0.38.0
 	k8s.io/code-generator v0.38.0
 	k8s.io/component-base v0.38.0
@@ -1763,7 +1763,7 @@ require (
 )
 
 require (
-	cel.dev/cel-go v0.32.0 // indirect
+	cel.dev/cel-go v0.33.4 // indirect
 	cloud.google.com/go/pubsub/v2 v2.6.0 // indirect
 	code.cloudfoundry.org/clock v0.0.0-20180518195852-02e53af36e6c // indirect
 	cyphar.com/go-pathrs v0.2.7 // indirect
