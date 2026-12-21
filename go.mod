@@ -271,7 +271,7 @@ require (
 	github.com/bep/gitmap v1.9.0
 	github.com/bep/goat v0.5.0
 	github.com/bep/godartsass v1.2.0
-	github.com/bep/godartsass/v2 v2.5.0
+	github.com/bep/godartsass/v2 v2.6.0
 	github.com/bep/golibsass v1.2.0
 	github.com/bep/gowebp v0.4.0
 	github.com/bep/imagemeta v1.2.1
@@ -700,7 +700,7 @@ require (
 	github.com/gogs/chardet v0.0.0-20211120154057-b7413eaefb8f
 	github.com/gohugoio/hashstructure v1.1.0
 	github.com/gohugoio/httpcache v0.9.0
-	github.com/gohugoio/hugo v0.172.2
+	github.com/gohugoio/hugo v0.172.4
 	github.com/gohugoio/hugo-goldmark-extensions/extras v0.7.0
 	github.com/gohugoio/hugo-goldmark-extensions/passthrough v0.6.0
 	github.com/gohugoio/locales v0.15.5
