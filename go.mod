@@ -1392,8 +1392,8 @@ require (
 	github.com/smallstep/cli-utils v0.12.2
 	github.com/smallstep/go-attestation v0.4.9
 	github.com/smallstep/nosql v0.8.0
-	github.com/smallstep/pkcs7 v0.2.3
-	github.com/smallstep/scep v0.1.0
+	github.com/smallstep/pkcs7 v0.3.0
+	github.com/smallstep/scep v0.2.0
 	github.com/smallstep/truststore v0.13.0
 	github.com/smarty/assertions v1.16.0
 	github.com/smartystreets/goconvey v1.8.1
