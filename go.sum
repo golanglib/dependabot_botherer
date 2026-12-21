@@ -5194,11 +5194,11 @@ github.com/smallstep/linkedca v0.26.0/go.mod h1:Z8c7EgVrSHNhshIhRnUGfKfE796+TwF2
 github.com/smallstep/nosql v0.8.0 h1:FBTCUfKPmWYbrozW+RBKu+fnvbn+zr5rVli/XB4Jp4A=
 github.com/smallstep/nosql v0.8.0/go.mod h1:5dUpNotHLHhOUapP0PLBVVfp3tG1DFC31VRccg+Cqwo=
 github.com/smallstep/pkcs7 v0.1.1/go.mod h1:dL6j5AIz9GHjVEBTXtW+QliALcgM19RtXaTeyxI+AfA=
-github.com/smallstep/pkcs7 v0.2.3 h1:bhoQ3TeZmdoXTatcwxCbk+FMcdsyr0gYrrW2Xq2qr+s=
-github.com/smallstep/pkcs7 v0.2.3/go.mod h1:7STkdKhZaZe4xNEXTtY4j1NGeST1gYM4GA40kC5iqr8=
+github.com/smallstep/pkcs7 v0.3.0 h1:sTawZnX47pMJkdpOjMXAqCwhNnGVJCwBqHAReAhQwo4=
+github.com/smallstep/pkcs7 v0.3.0/go.mod h1:7STkdKhZaZe4xNEXTtY4j1NGeST1gYM4GA40kC5iqr8=
 github.com/smallstep/scep v0.0.0-20241223071629-a37a330173bc/go.mod h1:bENyEPpujhqigQx115AitJTc11LZmGUNk0ftgyhcNus=
-github.com/smallstep/scep v0.1.0 h1:VhIG5KWhft7m8gFJiyshskpWEO1BI24u8bL9H+xfeuI=
-github.com/smallstep/scep v0.1.0/go.mod h1:pV9RqhAhNxNP3jswqL+XaWaPMAkWUU4ibFn8tgbjOjI=
+github.com/smallstep/scep v0.2.0 h1:RJfBZWFjeSBmz6FeAjSmBfG3kVDyKxT1XveB0TiEcQo=
+github.com/smallstep/scep v0.2.0/go.mod h1:s0RQ+5IazLPw6+ajvJtM2ZWnnjKqnxOyXj9Jh0UWuuo=
 github.com/smallstep/truststore v0.13.0 h1:90if9htAOblavbMeWlqNLnO9bsjjgVv2hQeQJCi/py4=
 github.com/smallstep/truststore v0.13.0/go.mod h1:3tmMp2aLKZ/OA/jnFUB0cYPcho402UG2knuJoPh4j7A=
 github.com/smarty/assertions v1.16.0 h1:EvHNkdRA4QHMrn75NZSoUQ/mAUXAYWfatfB01yTCzfY=
