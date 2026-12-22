@@ -1104,7 +1104,7 @@ require (
 	github.com/moby/ipvs v1.1.0
 	github.com/moby/locker v1.0.1
 	github.com/moby/patternmatcher v0.6.1
-	github.com/moby/sys/atomicwriter v0.1.0
+	github.com/moby/sys/atomicwriter v0.2.0
 	github.com/moby/sys/mountinfo v0.8.0
 	github.com/moby/sys/sequential v0.8.0
 	github.com/moby/sys/signal v0.7.1
