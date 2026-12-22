@@ -4874,8 +4874,8 @@ github.com/rcrowley/go-metrics v0.0.0-20250401214520-65e299d6c5c9 h1:bsUq1dX0N8A
 github.com/rcrowley/go-metrics v0.0.0-20250401214520-65e299d6c5c9/go.mod h1:bCqnVzQkZxMG4s8nGwiZ5l3QUCyqpo9Y+/ZMZ9VjZe4=
 github.com/redis/go-redis/v9 v9.24.1 h1:WZ9a1QO2mkLFLYyQ1IPFvS4xBuCuZy9eXtIxppdj/Z0=
 github.com/redis/go-redis/v9 v9.24.1/go.mod h1:ted97kpLnB4S2KJkTkw+7GzRjgkFnU909IIrksu+ut4=
-github.com/redis/rueidis v1.0.80 h1:/vVSk3kO3wU7xCkyfzHdFAaGTKyu+XU7tO5K+g+7CZs=
-github.com/redis/rueidis v1.0.80/go.mod h1:lczrf+WTjpMDF3R53dLM1TMCrwMtsg2Tcea3RX4Za4w=
+github.com/redis/rueidis v1.0.81 h1:7u7PY/quV25d0JyEk7wcc5I2NxsPDYPWJRS5NerIiuU=
+github.com/redis/rueidis v1.0.81/go.mod h1:lczrf+WTjpMDF3R53dLM1TMCrwMtsg2Tcea3RX4Za4w=
 github.com/refraction-networking/utls v1.8.2 h1:j4Q1gJj0xngdeH+Ox/qND11aEfhpgoEvV+S9iJ2IdQo=
 github.com/refraction-networking/utls v1.8.2/go.mod h1:jkSOEkLqn+S/jtpEHPOsVv/4V4EVnelwbMQl4vCWXAM=
 github.com/relvacode/iso8601 v1.8.3 h1:8h2uX8q1kG/nioHh7WpG2ywfnM4OW6MhRGK4M5O0Odk=
