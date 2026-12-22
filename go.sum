@@ -876,8 +876,8 @@ github.com/ClickHouse/ch-go v0.76.0 h1:3kawObu3q1/1wLBvTrpEUxLnV4x3qgojagUV2uXdA
 github.com/ClickHouse/ch-go v0.76.0/go.mod h1:hGCgLFe0i67qX9oVNPBbMACdbogruy/rSrEMcaAddu8=
 github.com/ClickHouse/clickhouse-go v1.5.4 h1:cKjXeYLNWVJIx2J1K6H2CqyRmfwVJVY1OV1coaaFcI0=
 github.com/ClickHouse/clickhouse-go v1.5.4/go.mod h1:EaI/sW7Azgz9UATzd5ZdZHRUhHgv5+JMS9NSr2smCJI=
-github.com/ClickHouse/clickhouse-go/v2 v2.52.0 h1:9KWqAOLCEchM0NYS+zO65nJglrR8DdwsNEzl0FY+Szw=
-github.com/ClickHouse/clickhouse-go/v2 v2.52.0/go.mod h1:OtxyO7m9lEoPc25aUPCFJ8REeke4iNymUBp8dKuTKjo=
+github.com/ClickHouse/clickhouse-go/v2 v2.53.0 h1:GMbQMoHfoLLfB8tMdIXim1SGneEKOVOTEDl2FThK/EE=
+github.com/ClickHouse/clickhouse-go/v2 v2.53.0/go.mod h1:OtxyO7m9lEoPc25aUPCFJ8REeke4iNymUBp8dKuTKjo=
 github.com/CloudyKit/fastprinter v0.0.0-20200109182630-33d98a066a53/go.mod h1:+3IMCy2vIlbG1XG/0ggNQv0SvxCAIpPM5b1nCz56Xno=
 github.com/CloudyKit/fastprinter v0.0.0-20251202014920-1725d2651bd4 h1:DQ1+lDdBve+u+aovjh4wV6sYnvZKH0Hx8GaQOi4vYl8=
 github.com/CloudyKit/fastprinter v0.0.0-20251202014920-1725d2651bd4/go.mod h1:eauGmjfZG874MOAEPVeqg21mZCbTOLW+tFe8F7NpfnY=
