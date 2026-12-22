@@ -1509,7 +1509,7 @@ require (
 	github.com/vbatts/tar-split v0.12.5
 	github.com/vcaesar/cedar v0.50.1
 	github.com/vcaesar/tt v0.40.0
-	github.com/vektah/gqlparser/v2 v2.5.66
+	github.com/vektah/gqlparser/v2 v2.5.67
 	github.com/vektra/mockery/v2 v2.53.8
 	github.com/vishvananda/netlink v1.3.1
 	github.com/vishvananda/netns v0.0.5
