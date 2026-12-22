@@ -2430,8 +2430,8 @@ github.com/ghostiam/protogetter v1.0.2 h1:LODUypum0pUnmBE/PD3hll7vkX5OzSDy/ZMoof
 github.com/ghostiam/protogetter v1.0.2/go.mod h1:m/nMpC841v/KHpw7J3+R6h4aEStoeOPsGyU/HeNoPYY=
 github.com/gin-contrib/cors v1.7.12 h1:WuCiIUi0ZLjYiFUqP+/5bHYMtjzSeIVvs7jw2qBkmLc=
 github.com/gin-contrib/cors v1.7.12/go.mod h1:oNYQEiPpOdET8sYXxQPqXMoU7HJv4frcm8br19plLNU=
-github.com/gin-contrib/gzip v1.2.10 h1:wHeVRAuhY5/CNXEo0gdto+Ajo5FEfKIX9GH15bkzxGs=
-github.com/gin-contrib/gzip v1.2.10/go.mod h1:jDsAa3ADH+IKTOwF4HMtvw+mfXlKOaPjcSMOjykcOQ0=
+github.com/gin-contrib/gzip v1.2.11 h1:mv6tqiGxsSdZ2FhKFEb3MonyZ+xcHaPhwnXkrcqAkq4=
+github.com/gin-contrib/gzip v1.2.11/go.mod h1:4TlTVah2eRenEjAilTyHm+4PRUCk+cldARaI7lwnkME=
 github.com/gin-contrib/sessions v1.1.6 h1:8wSMl7M3vSBjGBm54/JzC8YamOH/QITOeaU7QI6cXsg=
 github.com/gin-contrib/sessions v1.1.6/go.mod h1:lmot9XT1bnFqKm5n0G9hDzIkJcOBJtnKKkpiDcOsjlM=
 github.com/gin-contrib/sse v0.1.0/go.mod h1:RHrZQHXnP2xjPF+u1gW/2HnVO7nvIa9PG3Gm+fLHvGI=
