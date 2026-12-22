@@ -1692,7 +1692,7 @@ require (
 	honnef.co/go/tools v0.8.2
 	howett.net/plist v1.0.1
 	k8s.io/api v0.38.0
-	k8s.io/apiextensions-apiserver v0.37.4
+	k8s.io/apiextensions-apiserver v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/apiserver v0.38.0
 	k8s.io/client-go v0.38.0
@@ -2059,6 +2059,7 @@ require (
 	gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7 // indirect
 	gopkg.in/tomb.v2 v2.0.0-20161208151619-d5d1b5820637 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
+	k8s.io/apiextensions-api v0.38.0 // indirect
 	pack.ag/amqp v0.11.0 // indirect
 	sigs.k8s.io/randfill v1.0.0 // indirect
 	sigs.k8s.io/structured-merge-diff/v7 v7.0.1 // indirect
