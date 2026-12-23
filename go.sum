@@ -2599,8 +2599,8 @@ github.com/go-ole/go-ole v1.2.4/go.mod h1:XCwSNxSkXRo4vlyPy93sltvi/qJq0jqQhjqQNI
 github.com/go-ole/go-ole v1.2.6/go.mod h1:pprOEPIfldk/42T2oK7lQ4v4JSDwmV0As9GaiUsvbm0=
 github.com/go-ole/go-ole v1.3.0 h1:Dt6ye7+vXGIKZ7Xtk4s6/xVdGDQynvom7xCFEdWr6uE=
 github.com/go-ole/go-ole v1.3.0/go.mod h1:5LS6F96DhAwUc7C+1HLexzMXY1xGRSryjyPPKW6zv78=
-github.com/go-openapi/analysis v1.0.4 h1:HvlH7lEqzQEhFXFvaz81PBXUx402BA8VkDYkGlPid7U=
-github.com/go-openapi/analysis v1.0.4/go.mod h1:FLIbA5NOqvvHoZnQjW18MZe8ejrLwotKSmFvI+ouUzk=
+github.com/go-openapi/analysis v1.0.5 h1:vai/CaYslAi6EeMRmAk+tJoZrhI9ZTMQwzS/SEzPKhw=
+github.com/go-openapi/analysis v1.0.5/go.mod h1:FLIbA5NOqvvHoZnQjW18MZe8ejrLwotKSmFvI+ouUzk=
 github.com/go-openapi/core/json v0.0.5 h1:vIrL93GKQgbyMBjgJw9skWs2uK0OTi3rFslPE49YNNQ=
 github.com/go-openapi/core/json v0.0.5/go.mod h1:iUgI9IOoocio57+WkMR3YKPVGcMYpjl9UsMRy33dUgU=
 github.com/go-openapi/errors v0.22.9 h1:HI9+SyVYiRzyeBQGv0CbWbQa+u2S0nny7G7AhY+UMiM=
