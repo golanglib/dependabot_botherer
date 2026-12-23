@@ -1157,7 +1157,7 @@ require (
 	github.com/nishanths/predeclared v0.4.0
 	github.com/nsqio/go-diskqueue v1.1.0
 	github.com/nsqio/go-nsq v1.1.0
-	github.com/nunnatsa/ginkgolinter v0.24.0
+	github.com/nunnatsa/ginkgolinter v0.25.0
 	github.com/nwaples/rardecode v1.1.3
 	github.com/nwaples/tacplus v0.0.3
 	github.com/nxadm/tail v1.4.11
