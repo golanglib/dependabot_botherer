@@ -110,7 +110,7 @@ require (
 	github.com/HdrHistogram/hdrhistogram-go v1.4.0
 	github.com/IBM/nzgo/v12 v12.0.14
 	github.com/IBM/sarama v1.62.0
-	github.com/JohannesKaufmann/dom v0.3.1
+	github.com/JohannesKaufmann/dom v0.3.2
 	github.com/JohannesKaufmann/html-to-markdown v1.6.0
 	github.com/JohannesKaufmann/html-to-markdown/v2 v2.5.2
 	github.com/Joker/hpp v1.0.0
