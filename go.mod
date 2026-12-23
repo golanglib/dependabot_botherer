@@ -635,7 +635,7 @@ require (
 	github.com/go-logr/stdr v1.2.2
 	github.com/go-logr/zapr v1.3.0
 	github.com/go-ole/go-ole v1.3.0
-	github.com/go-openapi/analysis v1.0.4
+	github.com/go-openapi/analysis v1.0.5
 	github.com/go-openapi/errors v0.22.9
 	github.com/go-openapi/inflect v1.0.1
 	github.com/go-openapi/jsonpointer v1.0.4
@@ -645,7 +645,7 @@ require (
 	github.com/go-openapi/spec v1.0.4
 	github.com/go-openapi/strfmt v0.28.1
 	github.com/go-openapi/swag v0.31.0
-	github.com/go-openapi/validate v1.0.6
+	github.com/go-openapi/validate v1.0.7
 	github.com/go-playground/assert/v2 v2.2.0
 	github.com/go-playground/form/v4 v4.5.2
 	github.com/go-playground/locales v0.14.2
@@ -672,7 +672,7 @@ require (
 	github.com/go-toolsmith/pkgload v1.2.2
 	github.com/go-toolsmith/strparse v1.1.0
 	github.com/go-toolsmith/typep v1.1.0
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/go-webauthn/revoke v0.1.10
 	github.com/go-webauthn/webauthn v0.18.2
 	github.com/go-webauthn/x v0.4.1
