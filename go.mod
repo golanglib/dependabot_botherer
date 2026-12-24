@@ -1410,7 +1410,7 @@ require (
 	github.com/spdx/tools-golang v0.5.7
 	github.com/speakeasy-api/jsonpath v0.7.1
 	github.com/spf13/afero v1.16.1
-	github.com/spf13/cast v1.10.0
+	github.com/spf13/cast v1.11.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/cobra-cli v1.3.0
 	github.com/spf13/jwalterweatherman v1.1.0
