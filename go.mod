@@ -1489,7 +1489,7 @@ require (
 	github.com/unidoc/pkcs7 v0.5.0
 	github.com/unidoc/timestamp v0.0.0-20200412005513-91597fd3793a
 	github.com/unidoc/unipdf/v3 v3.69.0
-	github.com/unidoc/unitype v0.5.1
+	github.com/unidoc/unitype v0.6.0
 	github.com/unknwon/com v1.0.1
 	github.com/unrolled/render v1.8.1
 	github.com/urfave/cli v1.22.17
