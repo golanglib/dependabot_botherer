@@ -645,7 +645,7 @@ require (
 	github.com/go-openapi/spec v1.0.4
 	github.com/go-openapi/strfmt v0.28.1
 	github.com/go-openapi/swag v0.31.0
-	github.com/go-openapi/validate v1.0.7
+	github.com/go-openapi/validate v1.1.0
 	github.com/go-playground/assert/v2 v2.2.0
 	github.com/go-playground/form/v4 v4.5.2
 	github.com/go-playground/locales v0.14.2
