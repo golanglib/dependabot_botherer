@@ -1044,7 +1044,7 @@ require (
 	github.com/mattn/go-colorable v0.1.16
 	github.com/mattn/go-ieproxy v0.0.12
 	github.com/mattn/go-isatty v0.0.24
-	github.com/mattn/go-runewidth v0.0.33
+	github.com/mattn/go-runewidth v0.0.34
 	github.com/mattn/go-shellwords v1.0.18
 	github.com/mattn/go-sqlite3 v1.14.55
 	github.com/mattn/goveralls v0.0.12
