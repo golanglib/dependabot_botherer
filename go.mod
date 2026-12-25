@@ -643,7 +643,7 @@ require (
 	github.com/go-openapi/loads v0.27.0
 	github.com/go-openapi/runtime v0.35.1
 	github.com/go-openapi/spec v1.0.4
-	github.com/go-openapi/strfmt v0.28.1
+	github.com/go-openapi/strfmt v0.28.2
 	github.com/go-openapi/swag v0.31.0
 	github.com/go-openapi/validate v1.1.0
 	github.com/go-playground/assert/v2 v2.2.0
