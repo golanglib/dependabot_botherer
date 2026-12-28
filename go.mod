@@ -344,7 +344,7 @@ require (
 	github.com/buildkite/terminal-to-html/v3 v3.18.0
 	github.com/butuzov/ireturn v0.4.1
 	github.com/butuzov/mirror v1.3.3
-	github.com/bytedance/gg v1.1.0
+	github.com/bytedance/gg v1.2.0
 	github.com/bytedance/go-tagexpr/v2 v2.9.11
 	github.com/bytedance/gopkg v0.2.0
 	github.com/bytedance/mockey v1.4.8
