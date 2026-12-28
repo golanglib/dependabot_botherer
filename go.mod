@@ -465,7 +465,7 @@ require (
 	github.com/cpuguy83/go-md2man v1.0.10
 	github.com/cpuguy83/go-md2man/v2 v2.0.7
 	github.com/creack/pty v1.1.24
-	github.com/crewjam/saml v0.6.3
+	github.com/crewjam/saml v0.6.5
 	github.com/cronokirby/saferith v0.33.1-0.20250226174546-1f11f94ce488
 	github.com/curioswitch/go-reassign v0.3.0
 	github.com/cyphar/filepath-securejoin v0.7.0
@@ -1766,6 +1766,7 @@ require (
 	cel.dev/cel-go v0.33.4 // indirect
 	cloud.google.com/go/pubsub/v2 v2.6.0 // indirect
 	code.cloudfoundry.org/clock v0.0.0-20180518195852-02e53af36e6c // indirect
+	code.dny.dev/ssrf v0.3.0 // indirect
 	cyphar.com/go-pathrs v0.2.7 // indirect
 	filippo.io/bigmod v0.1.0 // indirect
 	github.com/99designs/go-keychain v0.0.0-20191008050251-8e49817e8af4 // indirect
