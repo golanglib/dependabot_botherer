@@ -580,7 +580,7 @@ require (
 	github.com/gin-contrib/sessions v1.1.6
 	github.com/gin-contrib/sse v1.2.1
 	github.com/gin-contrib/timeout v1.2.6
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/git-lfs/git-lfs/v3 v3.8.1
 	github.com/git-lfs/gitobj/v2 v2.1.1
 	github.com/git-lfs/pktline v0.0.0-20210330133718-06e9096e2825
