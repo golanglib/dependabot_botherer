@@ -575,7 +575,7 @@ require (
 	github.com/getkin/kin-openapi v0.154.0
 	github.com/ghetzel/testify v1.4.1
 	github.com/ghostiam/protogetter v1.0.2
-	github.com/gin-contrib/cors v1.7.12
+	github.com/gin-contrib/cors v1.7.13
 	github.com/gin-contrib/gzip v1.2.12
 	github.com/gin-contrib/sessions v1.1.6
 	github.com/gin-contrib/sse v1.2.1
