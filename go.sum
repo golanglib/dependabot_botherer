@@ -2757,8 +2757,8 @@ github.com/gobwas/pool v0.2.1/go.mod h1:q8bcK0KcYlCgd9e7WYLm9LpyS+YeLd8JVDW6Wezm
 github.com/gobwas/ws v1.2.1/go.mod h1:hRKAFb8wOxFROYNsT1bqfWnhX+b5MFeJM9r2ZSwg/KY=
 github.com/gobwas/ws v1.6.1 h1:BcmVbOnoO1AXLIA69C6ePvWbHhCLCSYAGULL3RG+0hs=
 github.com/gobwas/ws v1.6.1/go.mod h1:q9xc6wHP8xO4NsQjTN1y7E37A9+fV/Xz2LgNcyeRbyE=
-github.com/gocarina/gocsv v0.0.0-20261121203658-07c44a65ffb9 h1:abxEeLwTt+8j/MDcoaUnbwU77oa7w3KcftKykzFml70=
-github.com/gocarina/gocsv v0.0.0-20261121203658-07c44a65ffb9/go.mod h1:5YoVOkjYAQumqlV356Hj3xeYh4BdZuLE0/nRkf2NKkI=
+github.com/gocarina/gocsv v1.0.1 h1:a+qmrAR1PAs4/0Iai9sH7iDlLv7T72jeRTCEjgqVINc=
+github.com/gocarina/gocsv v1.0.1/go.mod h1:AMZDQg4+mWEj2urcQ+AsgIRFQRCe4QUbcvYnWJyvYx0=
 github.com/goccy/go-json v0.9.11/go.mod h1:6MelG93GURQebXPDq3khkgXZkazVtN9CRI+MGFi0w8I=
 github.com/goccy/go-json v0.12.0 h1:pD+oWouAiz4yruwXIt/iT+lOMeyhr1aTtxzaMP/RgVI=
 github.com/goccy/go-json v0.12.0/go.mod h1:3NdmfEkZlB7YI5UFw/qdFKq8XN1aiWR0YyRPWZNQltY=
