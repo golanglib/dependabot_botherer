@@ -680,7 +680,7 @@ require (
 	github.com/gobuffalo/flect v1.0.3
 	github.com/gobwas/httphead v0.1.0
 	github.com/gobwas/ws v1.6.1
-	github.com/gocarina/gocsv v1.0.1
+	github.com/gocarina/gocsv v1.0.2
 	github.com/goccy/go-json v0.12.0
 	github.com/goccy/go-yaml v1.19.2
 	github.com/gochore/boltutil v0.2.0
