@@ -318,7 +318,7 @@ require (
 	github.com/bmatcuk/doublestar/v3 v3.0.0
 	github.com/bmatcuk/doublestar/v4 v4.10.7
 	github.com/bodgit/plumbing v1.3.0
-	github.com/bodgit/sevenzip v1.6.5
+	github.com/bodgit/sevenzip v1.6.7
 	github.com/bodgit/windows v1.0.1
 	github.com/boj/redistore v1.4.2
 	github.com/bombsimon/wsl v1.2.8
@@ -1628,7 +1628,7 @@ require (
 	go.uber.org/zap v1.28.0
 	go.uber.org/zap/exp v0.3.0
 	go.yaml.in/yaml/v3 v3.0.6
-	go4.org v0.0.0-20260112195520-a5071408f32f
+	go4.org v0.0.0-20261028031214-ed6929a230fe
 	go4.org/netipx v0.0.0-20260823151212-3075585bcbeb
 	go4.org/unsafe/assume-no-moving-gc v0.0.0-20231121144256-b99613f794b6
 	golang.org/x/arch v0.34.0
