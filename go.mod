@@ -638,7 +638,7 @@ require (
 	github.com/go-openapi/analysis v1.0.5
 	github.com/go-openapi/errors v0.23.0
 	github.com/go-openapi/inflect v1.0.2
-	github.com/go-openapi/jsonpointer v1.0.4
+	github.com/go-openapi/jsonpointer v1.0.5
 	github.com/go-openapi/jsonreference v1.0.4
 	github.com/go-openapi/loads v0.27.0
 	github.com/go-openapi/runtime v0.36.0
