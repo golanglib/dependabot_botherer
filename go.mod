@@ -635,7 +635,7 @@ require (
 	github.com/go-logr/stdr v1.2.2
 	github.com/go-logr/zapr v1.3.0
 	github.com/go-ole/go-ole v1.3.0
-	github.com/go-openapi/analysis v1.0.5
+	github.com/go-openapi/analysis v1.1.0
 	github.com/go-openapi/errors v0.23.0
 	github.com/go-openapi/inflect v1.0.1
 	github.com/go-openapi/jsonpointer v1.0.4
@@ -643,9 +643,9 @@ require (
 	github.com/go-openapi/loads v0.27.0
 	github.com/go-openapi/runtime v0.36.0
 	github.com/go-openapi/spec v1.0.4
-	github.com/go-openapi/strfmt v0.28.2
+	github.com/go-openapi/strfmt v0.29.0
 	github.com/go-openapi/swag v0.31.0
-	github.com/go-openapi/validate v1.1.0
+	github.com/go-openapi/validate v1.2.0
 	github.com/go-playground/assert/v2 v2.2.0
 	github.com/go-playground/form/v4 v4.5.2
 	github.com/go-playground/locales v0.14.2
