@@ -1385,8 +1385,8 @@ github.com/aws/aws-sdk-go-v2/service/codecommit v1.46.4 h1:MwtTWGdOaXyfsarnPDjPw
 github.com/aws/aws-sdk-go-v2/service/codecommit v1.46.4/go.mod h1:JZneU4ENn79l1yc2T6MO1oeZKrv1EVeTDt4VZpK7ADo=
 github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.3 h1:x27Mbc5YBxkoLnhLGB5427NuRyRG5uAP0dR54554y4Q=
 github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.3/go.mod h1:Q8p5S9IySMybYVSgHDfx3SpKqE2rXD98OqGb4WbpIbI=
-github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.3 h1:lZmiPtVQBtSKLvfaijfidxN8JjigosHCJgOtWE1AlhE=
-github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.3/go.mod h1:OAsyf6OYJ5unQ5gLTh9PvjVO48w/ZJzacrnlNE6XQTk=
+github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.4 h1:ZtP5FlNlfxlTD2s1nzIkrf+a94giePKo4P4FFji7xw0=
+github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.4/go.mod h1:9BlHpcHpD7nZITUXOGZZe8X51sJSRAiuU7RcH3/35kg=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.0 h1:JeA3SM5JOo+m1HNH00lsk71YNkRbQM2ec5h2oJ5/Lwo=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.0/go.mod h1:pq032Hh/0ysJf3obADMJxDg8YVlsSJ/aXy3Mk3V6nII=
 github.com/aws/aws-sdk-go-v2/service/ecs v1.101.0 h1:vvNAMg9BzF73Du+IAwSavv9Y26vxUmsS1NrqQH5Z+ao=
