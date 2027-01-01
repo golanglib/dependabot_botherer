@@ -999,7 +999,7 @@ require (
 	github.com/leonelquinteros/gotext v1.8.0
 	github.com/leonklingele/grouper v1.1.2
 	github.com/lestrrat-go/blackmagic v1.0.4
-	github.com/lestrrat-go/httpcc v1.0.1
+	github.com/lestrrat-go/httpcc v1.0.2
 	github.com/lestrrat-go/httprc v1.0.6
 	github.com/lestrrat-go/iter v1.0.2
 	github.com/lestrrat-go/jwx/v2 v2.1.7
