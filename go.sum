@@ -1360,8 +1360,8 @@ github.com/aws/aws-sdk-go-v2/config v1.34.4/go.mod h1:buC1M521gMRakJr+9TQ45tsEqf
 github.com/aws/aws-sdk-go-v2/credentials v1.13.24/go.mod h1:jYPYi99wUOPIFi0rhiOvXeSEReVOzBqFNOX5bXYoG2o=
 github.com/aws/aws-sdk-go-v2/credentials v1.22.4 h1:6Rp7yBt3lTAj+iUd/yw801BxSvGR2V/AJFRPVLwCnTg=
 github.com/aws/aws-sdk-go-v2/credentials v1.22.4/go.mod h1:lkJarCFXUNXgXTOEs0o8wcDIqghxG12PfEWDpYK+J04=
-github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.33 h1:ijWpDYrceQuzCT651vHtCeCyoi4b4GbweV0mm/Oq3pY=
-github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.33/go.mod h1:BelKzc1l94dp5C0IB2EgWJkS5Dyx5lChTyeAgPH/ZLQ=
+github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.34 h1:isoggZ5BDHBr6K/WtX27NIMG0NzdLzaR4nBLobGiPdg=
+github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.34/go.mod h1:oHdyVCLGcd1/4n7jLW/cfJMZqngSHSXQbOf6mHOyqDg=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.13.3/go.mod h1:4Q0UFP0YJf0NrsEuEYHpM9fTSEVnD16Z3uyEF7J9JGM=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.18 h1:EO6HztUE+Eb1D7BuVzv6wNrMJj3ccm/rmoOR4SAnkNI=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.18/go.mod h1:Lo3Mxdfo5+gEjGmx1j6//AykL9/gbhB40ohfKHadpkY=
