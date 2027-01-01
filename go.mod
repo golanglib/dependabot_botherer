@@ -232,7 +232,7 @@ require (
 	github.com/aws/aws-lambda-go v1.55.1
 	github.com/aws/aws-sdk-go v1.55.8
 	github.com/aws/aws-sdk-go-v2 v1.51.2
-	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.2
+	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.3
 	github.com/aws/aws-sdk-go-v2/config v1.34.3
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.3
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.33
