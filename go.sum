@@ -2607,8 +2607,8 @@ github.com/go-openapi/core/json v0.0.5 h1:vIrL93GKQgbyMBjgJw9skWs2uK0OTi3rFslPE4
 github.com/go-openapi/core/json v0.0.5/go.mod h1:iUgI9IOoocio57+WkMR3YKPVGcMYpjl9UsMRy33dUgU=
 github.com/go-openapi/errors v0.23.0 h1:pFjHzz0aegNzj8GzmbuL1J3WN5gdtmr6SCrB5TrqG7M=
 github.com/go-openapi/errors v0.23.0/go.mod h1:0FllCwpHz00paisHRInNYGXuOCsjRVqPcuC3tbiSOnk=
-github.com/go-openapi/go-yaml v0.0.8 h1:2kvJ2gIobnV3R1/shuwsVoLAAg7DRM63BXImvovKLs0=
-github.com/go-openapi/go-yaml v0.0.8/go.mod h1:pMsk2S5aHNgshYGvdTf81EYxO8xarehl354saIqGtRc=
+github.com/go-openapi/go-yaml v0.1.0 h1:FUqolEKcMPrkKOAvs3J9Z8qRyroBxtMUzjJrGXVAmUA=
+github.com/go-openapi/go-yaml v0.1.0/go.mod h1:mXzaOvuSQKeA0ck2L0YO+tlGIwxX6ruuYKoWf/W0OKg=
 github.com/go-openapi/inflect v1.0.2 h1:OxVGVQSQcSj2AzfUw4b0UEGjS5SzWtfs30ttXIHIgUI=
 github.com/go-openapi/inflect v1.0.2/go.mod h1:lxYFcPUUAw+O6UXnm1tPRgWDTLnH/Rwz4xdKInO0ccA=
 github.com/go-openapi/jsonpointer v1.0.5 h1:RTdqHggEKtuNqaO7PvlL85AMIz4wb1XpCsB0SX60KKc=
@@ -2655,8 +2655,8 @@ github.com/go-openapi/testify/enable/yaml/v2 v2.9.0 h1:lmv2n0blEITzQJs2LUffNaJud
 github.com/go-openapi/testify/enable/yaml/v2 v2.9.0/go.mod h1:GUsr41e47ALQEnvyqNFyBsl4ZET27sdu0/RGqEELpk4=
 github.com/go-openapi/testify/v2 v2.9.1 h1:sbhEDmel9hAIuGkjuXpxxbdpZvRzaLmpN1YFer5/NPw=
 github.com/go-openapi/testify/v2 v2.9.1/go.mod h1:4gUN8jC+RqOE2qjW/vDmfyTvl5BCht4qL7oca0odrak=
-github.com/go-openapi/validate v1.2.0 h1:3e6eQrdvQwB6Hw9+HkDySQ00WfT+Vnbw56R1pwbp77o=
-github.com/go-openapi/validate v1.2.0/go.mod h1:w++NVh2v5gwPkatobkrRjIUbzGnicmzwnu+nm2M+MJk=
+github.com/go-openapi/validate v1.2.1 h1:MFkwDM+3BFGRwwnXi7Y/3hgFssXt4v2hgbf7OHfFJlk=
+github.com/go-openapi/validate v1.2.1/go.mod h1:+yFGHf6VSh2xLNVrOFzdgc2t888PdNd9w8vSH5Pin9c=
 github.com/go-pdf/fpdf v0.5.0/go.mod h1:HzcnA+A23uwogo0tp9yU+l3V+KXhiESpt1PMayhOh5M=
 github.com/go-pdf/fpdf v0.6.0/go.mod h1:HzcnA+A23uwogo0tp9yU+l3V+KXhiESpt1PMayhOh5M=
 github.com/go-playground/assert/v2 v2.0.1/go.mod h1:VDjEfimB/XKnb+ZQfWdccd7VUvScMdVu0Titje2rxJ4=

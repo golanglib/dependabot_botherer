@@ -645,7 +645,7 @@ require (
 	github.com/go-openapi/spec v1.0.5
 	github.com/go-openapi/strfmt v0.29.0
 	github.com/go-openapi/swag v0.31.0
-	github.com/go-openapi/validate v1.2.0
+	github.com/go-openapi/validate v1.2.1
 	github.com/go-playground/assert/v2 v2.2.0
 	github.com/go-playground/form/v4 v4.5.2
 	github.com/go-playground/locales v0.14.2
@@ -1862,7 +1862,7 @@ require (
 	github.com/git-lfs/go-netrc v0.0.0-20250218165306-ba0029b43d11 // indirect
 	github.com/go-json-experiment/json v1.27.2 // indirect
 	github.com/go-openapi/core/json v0.0.5 // indirect
-	github.com/go-openapi/go-yaml v0.0.8 // indirect
+	github.com/go-openapi/go-yaml v0.1.0 // indirect
 	github.com/go-openapi/swag/cmdutils v0.31.0 // indirect
 	github.com/go-openapi/swag/conv v0.31.0 // indirect
 	github.com/go-openapi/swag/fileutils v0.31.0 // indirect
