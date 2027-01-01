@@ -1383,8 +1383,8 @@ github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.96.1 h1:15pVJ7wa62A/xVeHZ
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.96.1/go.mod h1:33BNisojOHPQ5hl+CiTADeqyqp80t2E43Z0dlslz+Ps=
 github.com/aws/aws-sdk-go-v2/service/codecommit v1.46.4 h1:MwtTWGdOaXyfsarnPDjPwOY7bg3wa16/gTXlXk1HJfQ=
 github.com/aws/aws-sdk-go-v2/service/codecommit v1.46.4/go.mod h1:JZneU4ENn79l1yc2T6MO1oeZKrv1EVeTDt4VZpK7ADo=
-github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.3 h1:x27Mbc5YBxkoLnhLGB5427NuRyRG5uAP0dR54554y4Q=
-github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.3/go.mod h1:Q8p5S9IySMybYVSgHDfx3SpKqE2rXD98OqGb4WbpIbI=
+github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.4 h1:Z2gt4NKPoHw7b+XYtJlO3YFjgdnSqr+nxIohYjm9Woc=
+github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.4/go.mod h1:av3EI/qrhWaq+T/7KcCt13fjEajdDVA3+KPv/fCxfIE=
 github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.4 h1:ZtP5FlNlfxlTD2s1nzIkrf+a94giePKo4P4FFji7xw0=
 github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.4/go.mod h1:9BlHpcHpD7nZITUXOGZZe8X51sJSRAiuU7RcH3/35kg=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.0 h1:JeA3SM5JOo+m1HNH00lsk71YNkRbQM2ec5h2oJ5/Lwo=
@@ -1397,8 +1397,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.33 h1:sPSsDk
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.33/go.mod h1:24yxGt+nd18jR99/rKh3pu25wZguyF4zxLHjQxdYg8I=
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.22 h1:xqpbAWfvlFvHVxas3jwAPQbZQlOPB/uE3SV2zLiBwz0=
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.22/go.mod h1:eQwqYewf5rS+Y6b2+GPnTZtw3+hTheO7Te8bjGjY2Lw=
-github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.20 h1:2o6xFzboJTpFkVT5VONA63MUAWhqIvrSvEjDjkef1BI=
-github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.20/go.mod h1:1+usv8Tm9k9gPU3+ofpT1wBMSEzzMwWmBCdiMwOUmmc=
+github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.21 h1:oeqnVvmbS0xL80f86AHmyOnZAdFS7+OiVfQp7sHiKLY=
+github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.21/go.mod h1:0y13pJjJKXwPrBkJkqOJoyjHjT+gH+q4q7SlAqV9IJ8=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.9.27/go.mod h1:EOwBD4J4S5qYszS5/3DpkejfuK+Z5/1uzICfPaZLtqw=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.21 h1:JJeP2kcewcEsJ415wvnURP8cPkYdPB6YDYbX+AQPld0=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.21/go.mod h1:I8cf1HPh/5YwP4ng0CXgRobUoHmOPCc3VqGyBZZJfps=
