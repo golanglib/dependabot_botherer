@@ -233,11 +233,11 @@ require (
 	github.com/aws/aws-sdk-go v1.55.8
 	github.com/aws/aws-sdk-go-v2 v1.51.3
 	github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream v1.8.3
-	github.com/aws/aws-sdk-go-v2/config v1.34.3
-	github.com/aws/aws-sdk-go-v2/credentials v1.22.3
+	github.com/aws/aws-sdk-go-v2/config v1.34.4
+	github.com/aws/aws-sdk-go-v2/credentials v1.22.4
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.33
-	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.17
-	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.42
+	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.18
+	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.43
 	github.com/aws/aws-sdk-go-v2/service/cloudwatch v1.79.3
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.96.2
 	github.com/aws/aws-sdk-go-v2/service/codecommit v1.46.4
@@ -247,9 +247,9 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/kinesis v1.60.4
 	github.com/aws/aws-sdk-go-v2/service/kms v1.66.0
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.4
-	github.com/aws/aws-sdk-go-v2/service/sso v1.41.3
-	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.3
-	github.com/aws/aws-sdk-go-v2/service/sts v1.57.3
+	github.com/aws/aws-sdk-go-v2/service/sso v1.41.4
+	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.4
+	github.com/aws/aws-sdk-go-v2/service/sts v1.57.4
 	github.com/aws/aws-sdk-go-v2/service/timestreamwrite v1.47.3
 	github.com/aws/smithy-go v1.33.1
 	github.com/awslabs/aws-lambda-go-api-proxy v0.16.2
@@ -1812,7 +1812,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.21 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/s3shared v1.21.3 // indirect
 	github.com/aws/aws-sdk-go-v2/service/secretsmanager v1.40.2 // indirect
-	github.com/aws/aws-sdk-go-v2/service/signin v1.16.3 // indirect
+	github.com/aws/aws-sdk-go-v2/service/signin v1.16.4 // indirect
 	github.com/awslabs/kinesis-aggregation/go/v2 v2.0.0-20241004223953-c2774b1ab29b // indirect
 	github.com/aymerick/douceur v0.2.0 // indirect
 	github.com/bgentry/go-netrc v0.0.0-20140422174119-9fd32a8b3d3d // indirect
